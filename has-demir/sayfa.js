@@ -3,6 +3,25 @@
   const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
   const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // Alttaki resimler: üst kısım açılınca sırayla arka planda iner, kaydırınca hazır olur
+  const indir = (u) => new Promise((ok) => { const i = new Image(); i.onload = i.onerror = ok; i.src = u; });
+  const kok = document.currentScript.src.replace(/sayfa\.js.*$/, '');
+  const arkadan = async () => {
+    if (navigator.connection && navigator.connection.saveData) return;
+    const sira = [];
+    for (const i of $$('main img[loading=lazy], main img[data-src]')) sira.push(i);
+    const is = async () => {
+      for (let i; (i = sira.shift());) {
+        const u = i.dataset.src || i.src;
+        await indir(u);
+        if (i.dataset.src) { i.src = u; i.removeAttribute('data-src'); } else i.loading = 'eager';
+      }
+    };
+    await Promise.all([is(), is(), is()]);
+    for (const f of ['kedi-yalan', 'kedi-uyu']) await indir(kok + 'img/' + f + '.webp?v=4');
+  };
+  if (document.readyState === 'complete') arkadan(); else addEventListener('load', arkadan);
+
   // Ocak
   const ocak = $('.ocak'), tuval = $('.ocak canvas');
   const yak = () => {
