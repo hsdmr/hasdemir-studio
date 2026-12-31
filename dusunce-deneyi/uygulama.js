@@ -16,8 +16,7 @@ async function dosyaOku(yol){
 
 /* Ana dosyayı ve içinde adı geçen kişi dosyalarını birlikte okur. */
 async function hikayeOku(ana,al){
-  const l=[ana];
-  for(const d of Okuyucu.ekDosyalar(ana.metin)) l.push({ad:d,metin:await al(d)});
+  const l=[ana,...await Promise.all(Okuyucu.ekDosyalar(ana.metin).map(async d=>({ad:d,metin:await al(d)})))];
   return Okuyucu.oku(l);
 }
 
