@@ -8,22 +8,39 @@ başlık: Borç Meselesi
 özet: Kırk bin lira, beş kişi, tek sokak. Aynı olay, herkesin kendi yerinden.
 tanıtım: Bir arkadaş öbüründen kırk bin lira borç alıyor. Sokakta herkesin bu parayla bir derdi var, kimse de öbürününkini tam bilmiyor.
 tanıtım: Birini seç, olayı onun yerinde baştan yaşa. Sonra bir başkası ol. Bir hikâyede söylediğin söz, öbüründe karşına çıkar.
-süre: Kişi başına yaklaşık on beş dakika
+süre: Kişi başına yaklaşık altı dakika
 resim: sokak.svg
 dosya: 01-borc-deniz.txt
 dosya: 01-borc-emre.txt
 
+// ON TUR (herkesin hikâyesinde tam on sahne olur, aynı sırada, aynı günlerde)
+//  1 kahvede telefon        deniz.telefon    emre.zarf
+//  2 on gün sonra, akşam    deniz.asansor    emre.dokuz
+//  3 cumartesi gecesi       deniz.kepenk     emre.kepenk
+//  4 pazar, alt kat         deniz.kapi       emre.kombi
+//  5 aynı gün, mutfak       deniz.zarf       emre.mutfak
+//  6 cuma                   deniz.anahtar / bos / kapandi / kart / kagit    emre.cuma / persembe / yikamaci
+//  7 iki hafta sonra, kahve deniz.riza       emre.masa / bardak / arka
+//  8 Filiz abla anlatıyor   deniz.simit      emre.abla
+//  9 pazar yemeği           deniz.imza       emre.imza
+// 10 üç ay sonra            deniz.son        emre.son
+
+// DEĞİŞMEYEN OLAYLAR (kimse seçimiyle bunları bozamaz, yoksa iki hikâye birbirini tutmaz)
+// Emre zarfı kahvede vermez, o pazar Deniz'in mutfağına götürür, cumayı da orada söyler.
+// Kepenk gecesi sonunda Emre'nin ağzından "kira yoktu" çıkar. Rıza abiden otuz bin ister. Banka kâğıdı o pazar masaya gelir.
+// Zarfın kimde kalacağına, Rıza abiye ne denileceğine, imzaya Deniz karar verir. Zarf Emre'de kalırsa akıbetine Emre karar verir.
+
 // ORTAK GERÇEKLER (hepsinin hikâyesinde aynı kalır)
 // Kira ayda on bin. Kırk bin = dört kira. Deniz'in iki ay kira borcu var (yirmi bin = Emre'nin zarfı).
-// "defter" sahnesinde yeni ay gelmiştir: zarfı alan bir ay, almayan üç ay borçludur.
-// Emre borcu "dükkânın kirası" diye istedi, dükkân babadan kalma, kirası yok. Para o akşam bir maçın ikinci yarısına gitti.
+// İmza sahnesinde yeni ay gelmiştir: zarfı alan bir ay, almayan üç ay borçludur.
+// Emre borcu "dükkânın kirası" diye istedi, dükkân babadan kalma, kirası yok. Para o akşam bir maça gitti.
 // Toplam borç yüz seksen bin, dokuz isim, en alttaki Deniz. Üçü dışarıdan, öbürleri tanıdık. Yüz bin kredi o üçünü kapatır.
 // Oto yıkamacı cumaya yirmi istiyor, olmazsa haftaya yirmi beş.
-// İki yıl önce bir kere daha oldu: Filiz abla annelerinin üç bileziğini sattı, kredi çekti.
+// İki yıl önce bir kere daha oldu: Filiz abla annelerinin bileziklerini sattı, kredi çekti.
 // Nermin Hanım geçen kış "kombi" için dört bin verdi. Emre'nin kombisi yok, sobalı. Borusunu Nermin Hanım'ın rahmetli eşi takmıştı.
-// Emre Rıza abiden otuz bin istedi. Rıza abide duran para kızının okul parası.
-// Eski telefon doksan ikinci dakikada duvara fırladı. Yenisini Filiz abla aldı, kilidini de o koydu, her akşam dokuzda arar.
-// Kebap gecesi üç yıl önce: dört yüz lira dokuz bin oldu. Künefe, yağmur, şarkı.
+// Rıza abide duran para kızının okul parası, otuz bin.
+// Emre'nin eski telefonu bir maçın sonunda duvara çarptı. Yenisini Filiz abla aldı, kilidini de o koydu, her akşam dokuzda arar.
+// Son sahnede Emre kırk bir gündür oynamıyor. Bu ikinci sayışı, ilki otuz üçte bitti.
 
 
 # KİŞİ deniz

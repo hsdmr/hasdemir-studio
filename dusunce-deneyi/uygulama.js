@@ -3,6 +3,7 @@
 "use strict";
 const $=id=>document.getElementById(id), sahne=$("sahne"), {uyar,ilkUyan,sayfalar}=Okuyucu;
 let H=null, O=null, ad=null, s={}, sira=0; /* açık hikâye, oynanan kişinin hikâyesi, ad kalıbı, seçimler, sahne sırası */
+let gelen=null; /* arkadaşın bağlantısıyla açıldıysa {kod, setler:{kişi:{sahne:seçenek}}} */
 
 /* Tek dosyalık sürümde hikâyeler sayfanın içine gömülüdür (araclar/tek_dosya.cjs), yoksa hikayeler/ klasöründen okunur. */
 async function dosyaOku(yol){
@@ -70,17 +71,19 @@ function resmiKoy(metin){
   $("resim").append(document.importNode(k,true));
 }
 
-/* ---- Kayıt: yalnız bu cihazda. Her kişinin yarım kalanı ayrı durur, bitenler bir arada ---- */
+/* ---- Kayıt: yalnız bu cihazda. Her kişinin yarım kalanı ayrı durur, bitenler bir arada.
+   Arkadaşla oynanan, kendi başına oynadıklarına karışmaz: yarımı bağlantının adıyla durur, bitince "bitti"ye yazılmaz. ---- */
 const kayitAdi=(h,ne)=>"dusunce-deneyi-"+h.kimlik+"-"+ne;
 const yaz=(n,d)=>{try{localStorage.setItem(n,JSON.stringify(d))}catch(e){}}, al=n=>{try{return JSON.parse(localStorage.getItem(n))}catch(e){return null}};
-const kaydet=()=>yaz(kayitAdi(H,O.id),{s,sahne:O.sahneler[sira].id});
-const kayitSil=()=>{try{localStorage.removeItem(kayitAdi(H,O.id))}catch(e){}};
-const bitenler=h=>al(kayitAdi(h,"bitti"))||{};
+const yarim=(h,o)=>kayitAdi(h,o.id+(gelen?"-"+gelen.kod:""));
+const kaydet=()=>yaz(yarim(H,O),{s,sahne:O.sahneler[sira].id});
+const kayitSil=()=>{try{localStorage.removeItem(yarim(H,O))}catch(e){}};
+const bitenler=h=>gelen?gelen.setler:al(kayitAdi(h,"bitti"))||{};
 const secenekVar=(o,sahne,sec)=>o.sahneler.some(x=>x.id===sahne&&x.secenekler.some(c=>c.id===sec));
 /* Hikâye sonradan değişmiş, eski seçimlerden biri kalkmışsa kayıt sayılmaz. */
 function kayitOku(h,o){
   try{
-    const k=al(kayitAdi(h,o.id)), i=o.sahneler.findIndex(x=>x.id===k.sahne), t=Okuyucu.yabancilar(h,o.id,bitenler(h));
+    const k=al(yarim(h,o)), i=o.sahneler.findIndex(x=>x.id===k.sahne), t=Okuyucu.yabancilar(h,o.id,bitenler(h));
     if(i<1) return null;
     for(const [n,d] of Object.entries(k.s)){
       if(n.includes(".")){const [kim,ne]=n.split(".");if(n in t&&secenekVar(h.oyunlar[kim],ne,d))t[n]=d;continue;}
@@ -93,18 +96,55 @@ function kayitOku(h,o){
 }
 const oynanir=h=>Object.values(h.oyunlar).filter(o=>!o.kapali);
 
+/* ---- Arkadaşla oynama: bitirenin seçimleri bağlantının # sonrasında gider, o kısım hiçbir sunucuya ulaşmaz ---- */
+function adresiYaz(kod){try{history.replaceState(null,"",kod?"#b="+kod:location.pathname+location.search)}catch(e){}}
+function baglanti(kod){
+  const c=document.querySelector('link[rel="canonical"]');
+  return (/^https?:$/.test(location.protocol)||!c?location.origin+location.pathname:c.href)+"#b="+kod;
+}
+function gonderDugmesi(yazi,soz,setler){
+  const b=dugme("ileri",yazi,async()=>{
+    const url=baglanti(Okuyucu.bagla(H,setler)), metin=soz+" "+url;
+    if(navigator.share){try{await navigator.share({text:metin});return;}catch(e){if(e.name==="AbortError")return;}}
+    let oldu=false; try{await navigator.clipboard.writeText(metin);oldu=true;}catch(e){}
+    let k=b.nextElementSibling; if(!k||!k.classList.contains("kopya")){k=el("div","kopya");b.after(k);}
+    const y=document.createElement("textarea");y.readOnly=true;y.rows=4;y.value=metin;y.setAttribute("aria-label","Gönderilecek yazı");y.onfocus=()=>y.select();
+    k.replaceChildren(el("p","dip",oldu?"Kopyalandı. Arkadaşına yapıştırıp gönder.":"Bunu kopyalayıp arkadaşına gönder."),y);
+  });
+  return b;
+}
+/* Bağlantıyla gelindiyse hikâyesini bulup açar, yoksa listeyi gösterir. */
+async function acilis(){
+  const kod=(location.hash.match(/^#b=(.+)$/)||[])[1];
+  if(!kod) return anaSayfa();
+  try{
+    const kimlik=Okuyucu.bagKimligi(kod);
+    for(const d of await listeOku()){
+      const metin=await dosyaOku(d);
+      if(Okuyucu.oku(metin).kimlik!==kimlik) continue;
+      const h=await hikayeOku({ad:d,metin},dosyaOku), setler=h.hatalar.length?null:Okuyucu.coz(h,kod);
+      if(!setler) return olmadi(h.hatalar);
+      if(setler==="eski") return olmadi([{ne:"Hikâye, bu bağlantı gönderildikten sonra değişti. Arkadaşın yeniden oynayıp yeni bağlantı göndersin."}]);
+      if(setler==="bozuk") return olmadi([{ne:"Bağlantının bir kısmı eksik. Mesajdaki bağlantıya dokunarak aç ya da arkadaşından yeniden iste."}]);
+      h.listeden=true; return hikayeAc(h,{kod,setler});
+    }
+    olmadi([{ne:"Bu bağlantıdaki hikâye burada yok."}]);
+  }catch(e){olmadi([{ne:"Hikâye açılamadı. İnternetini denetleyip sayfayı yenile."}]);}
+}
+
 /* ---- Hikâye listesi ---- */
+const listeOku=async()=>(await dosyaOku("liste.txt")).split(/\r?\n/).map(x=>x.trim()).filter(x=>x&&!x.startsWith("//"));
 async function anaSayfa(){
-  H=O=null;ad=null;resmiKoy("");yak("");document.title="Düşünce Deneyi";
-  const kutu=el("div","secenekler"), not=el("p","dip","Cevapların yalnızca bu cihazda durur, hiçbir yere gönderilmez.");
+  gelen=null;adresiYaz("");H=O=null;ad=null;resmiKoy("");yak("");document.title="Düşünce Deneyi";
+  const kutu=el("div","secenekler"), not=el("p","dip","Cevapların yalnızca bu cihazda durur. Bir arkadaşına sen göndermedikçe hiçbir yere gitmez.");
   goster([el("h1","","Düşünce Deneyi"),el("p","","Bir olayın içindeki insanlardan biri oluyorsun, ne yapacağını sen seçiyorsun. Sonra aynı olayı bir de ötekinin yerinden yaşıyorsun."),
     kutu,dugmeler(dugme("sade","Dosyadan hikâye aç",()=>$("dosya").click())),not]);
   let adlar;
-  try{adlar=(await dosyaOku("liste.txt")).split(/\r?\n/).map(x=>x.trim()).filter(x=>x&&!x.startsWith("//"));}
+  try{adlar=await listeOku();}
   catch(e){kutu.replaceChildren(el("p","","Hikâye klasörüne ulaşılamadı. Elindeki hikâye dosyasını aşağıdan açabilirsin."));return;}
   const kartlar=await Promise.all(adlar.map(async d=>{
     try{
-      const h=await hikayeOku({ad:d,metin:await dosyaOku(d)},dosyaOku), b=el("button","hikaye");
+      const h=await hikayeOku({ad:d,metin:await dosyaOku(d)},dosyaOku), b=el("button","hikaye"); h.listeden=true;
       b.append(el("b","",h.baslik||d));
       if(h.ozet) b.append(h.ozet);
       const durum=h.hatalar.length?"Dosyada düzeltilecek "+h.hatalar.length+" yer var":oynanir(h).some(o=>kayitOku(h,o))?"Yarım kaldı, kaldığın yerden sürer":h.sure;
@@ -123,16 +163,16 @@ $("dosya").onchange=async e=>{
   catch(x){olmadi([{ne:x.message}]);}
 };
 function olmadi(hatalar){
-  H=O=null;ad=null;resmiKoy("");yak("");
+  gelen=null;  H=O=null;ad=null;resmiKoy("");yak("");
   const u=el("ul","yol");
   hatalar.slice(0,20).forEach(x=>{const li=el("li"),n=document.createElement("b"),y=document.createElement("span");n.textContent=(x.dosya?x.dosya+", ":"")+(x.satir?x.satir+". satır":"");y.textContent=x.ne;if(n.textContent)li.append(n);li.append(y);u.append(li);});
   goster([el("h2","","Bu hikâye açılamadı"),u,dugmeler(listeye())]);
 }
-async function hikayeAc(h){
+async function hikayeAc(h,arkadas=null){
   if(h.hatalar.length) return olmadi(h.hatalar);
-  H=h;O=null;ad=Okuyucu.adKalibi(h);document.title="Düşünce Deneyi: "+h.baslik;
+  H=h;O=null;gelen=arkadas;ad=Okuyucu.adKalibi(h);document.title="Düşünce Deneyi: "+h.baslik;
   let resim=""; try{resim=h.resim?await dosyaOku(h.resim):"";}catch(e){}
-  if(H===h){resmiKoy(resim);kapak();}
+  if(H===h){resmiKoy(resim);gelen&&!oynanir(h).some(o=>!gelen.setler[o.id])?yanYana():kapak();}
 }
 
 /* ---- Oyun ---- */
@@ -143,12 +183,15 @@ function kapak(){
   const l=Object.values(H.oyunlar).sort((a,b)=>!!a.kapali-!!b.kapali).map(o=>{
     const k=H.kisiler[o.id], b=el("button","kisi"), n=el("b","",k.ad); b.append(n);
     b.style.borderLeftColor=k.renk; if(o.ozet) b.append(...bicimle(o.ozet));
-    b.append(el("small","",o.kapali||(kayitOku(H,o)?"Yarım kaldı, kaldığın yerden sürer":biten[o.id]?"Bitirdin, istersen yeniden yaşa":o.sure||"")));
-    b.disabled=!!o.kapali; b.dataset.kisi=o.id; b.onclick=()=>kisiKapagi(o); return b;
+    const onun=gelen&&gelen.setler[o.id];
+    b.append(el("small","",onun?"Arkadaşın oynadı":o.kapali||(kayitOku(H,o)?"Yarım kaldı, kaldığın yerden sürer":biten[o.id]?"Bitirdin, istersen yeniden yaşa":o.sure||"")));
+    b.disabled=!!(o.kapali||onun); b.dataset.kisi=o.id; b.onclick=()=>kisiKapagi(o); return b;
   });
-  goster([...(H.ustYazi?[el("p","kim",H.ustYazi)]:[]),el("h1","",H.baslik),...H.tanitim.map(t=>el("p","",t)),
-    el("h3","","Kim olacaksın?"),dugmeler(...l,listeye())]);
+  goster([...(H.ustYazi?[el("p","kim",H.ustYazi)]:[]),el("h1","",H.baslik),...(gelen?[el("p","","Arkadaşın "+gelenAdlar()+" oldu ve seçimlerini yaptı. Sıra sende. Ne yaptığını hikâyenin içinde göreceksin.")]:H.tanitim.map(t=>el("p","",t))),
+    el("h3","","Kim olacaksın?"),dugmeler(...l,listeye()),
+    ...(!gelen&&H.listeden&&oynanir(H).length>1?[el("p","dip","İki kişi de oynanır: sen bitir, sırayı arkadaşına gönder, o da öteki kişi olsun.")]:[])]);
 }
+const gelenAdlar=()=>Object.keys(gelen.setler).map(x=>H.kisiler[x].ad).join(", ");
 function kisiKapagi(o){
   O=o; yak(o.yer,o.id);
   const k=kayitOku(H,o), biten=bitenler(H), bastan=()=>{s=Okuyucu.yabancilar(H,o.id,bitenler(H));sira=0;kayitSil();oku(0);};
@@ -156,7 +199,7 @@ function kisiKapagi(o){
   const once=oynanir(H).filter(x=>x!==o&&biten[x.id]).map(x=>H.kisiler[x.id].ad);
   goster([el("p","kim",H.baslik),el("h1","",H.kisiler[o.id].ad),...o.tanitim.map(t=>el("p","",t)),
     dugmeler(...l,dugme("sade","Başka birini seç",kapak)),
-    ...(once.length?[el("p","dip",once.join(", ")+" olarak yaptığın seçimler bu hikâyede de geçerli.")]:[]),...(o.sure?[el("p","dip",o.sure+".")]:[])]);
+    ...(once.length?[el("p","dip",gelen?"Arkadaşın "+gelenAdlar()+" oldu, yaptıkları bu hikâyede de geçerli.":once.join(", ")+" olarak yaptığın seçimler bu hikâyede de geçerli.")]:[]),...(o.sure?[el("p","dip",o.sure+".")]:[])]);
 }
 function oku(sayfa){
   const o=O.sahneler[sira], l=sayfalar(o.metin,s); yak(ilkUyan(o.yer,s)||O.yer,O.id);
@@ -177,19 +220,40 @@ function sec(o,c){
 }
 function sonraki(){for(let i=sira+1;i<O.sahneler.length;i++) if(uyar(O.sahneler[i].kosul,s)) return i; return -1;}
 function ilerle(){const i=sonraki();if(i<0) return son();sira=i;oku(0);}
+const liste=l=>{const u=el("ul","yol");u.append(...l);return u;};
+/* Kişinin sonundaki liste (söyleyemedikleri gibi); koşulları yalnız kendi seçimlerine baktığı için bağlantıdan da çıkar. */
+function sonListesi(b,s){
+  const x=(b.liste||[]).filter(y=>uyar(y.kosul,s));
+  return x.length?liste(x.map(y=>el("li","",y.deger))):b["liste bossa"]?el("p","",b["liste bossa"]):null;
+}
 function son(){
-  const biten=bitenler(H); biten[O.id]=Object.fromEntries(Object.entries(s).filter(([n])=>!n.includes("."))); yaz(kayitAdi(H,"bitti"),biten);
+  const benim=Object.fromEntries(Object.entries(s).filter(([n])=>!n.includes("."))), biten={...bitenler(H),[O.id]:benim};
   yak(O.yer,O.id);kayitSil();
-  const b=O.son||{}, liste=l=>{const u=el("ul","yol");u.append(...l);return u;}, l=[el("h2","",b.baslik||"Hikâye bitti")];
+  const arkadasla=!!gelen;
+  if(arkadasla){gelen={setler:biten,kod:Okuyucu.bagla(H,biten)};adresiYaz(gelen.kod);} else yaz(kayitAdi(H,"bitti"),biten);
+  const b=O.son||{}, l=[el("h2","",b.baslik||"Hikâye bitti")];
   l.push(liste(O.sahneler.filter(o=>s[o.id]).map(o=>{const li=el("li");li.append(el("b","",o.ad),el("span","",o.secenekler.find(c=>c.id===s[o.id]).yazi));return li;})));
-  if(b.liste){
-    const x=b.liste.filter(y=>uyar(y.kosul,s));
-    if(x.length||b["liste bossa"]) l.push(el("h3","",b["liste basligi"]||""),x.length?liste(x.map(y=>el("li","",y.deger))):el("p","",b["liste bossa"]));
-  }
+  const x=sonListesi(b,s); if(x) l.push(el("h3","",b["liste basligi"]||""),x);
   if(b.soru) l.push(el("h3","",b["soru basligi"]||"Aklında kalsın"),el("p","",b.soru));
-  const kalan=oynanir(H).filter(o=>o!==O), yeni=kalan.filter(o=>!biten[o.id]), bastan=()=>kisiKapagi(O);
-  if(yeni.length===1){const k=H.kisiler[yeni[0].id];l.push(dugmeler(dugme("ileri","Şimdi "+k.ad+" ol",()=>kisiKapagi(yeni[0])),dugme("","Baştan, bu kez başka seç",bastan),listeye()));}
-  else l.push(dugmeler(...(kalan.length?[dugme("ileri","Başka biri ol",kapak)]:[]),dugme(kalan.length?"":"ileri","Baştan, bu kez başka seç",bastan),listeye()));
+  if(arkadasla){l.push(ileri("İkinizinkini yan yana gör",yanYana));return goster(l);}
+  const kalan=oynanir(H).filter(o=>o!==O), yeni=kalan.filter(o=>!biten[o.id]), bastan=()=>kisiKapagi(O), gonder=H.listeden&&kalan.length;
+  if(gonder) l.push(el("p","dip","Sırayı gönderirsen arkadaşın öteki kişi olur, senin yaptıkların onun hikâyesine düşer. Bitirince o da sana gönderir, ikinizin sonu yan yana gelir."));
+  l.push(dugmeler(...(gonder?[gonderDugmesi("Sırayı arkadaşına gönder","“"+H.baslik+"” hikâyesinde ben "+H.kisiler[O.id].ad+" oldum. Sıra sende.",{[O.id]:benim})]:[]),
+    ...(kalan.length?[yeni.length===1?dugme(gonder?"":"ileri","Şimdi "+H.kisiler[yeni[0].id].ad+" ol",()=>kisiKapagi(yeni[0])):dugme(gonder?"":"ileri","Başka biri ol",kapak)]:[]),
+    dugme(kalan.length?"":"ileri","Baştan, bu kez başka seç",bastan),listeye()));
   goster(l);
 }
-anaSayfa();
+/* İki arkadaşın sonu yan yana. Dönüş bağlantısı da doğrudan burayı açar. */
+function yanYana(){
+  O=null;yak("");
+  const k=el("div","ikili"), adlar=Object.keys(gelen.setler);
+  k.append(...adlar.map(x=>{
+    const b=H.oyunlar[x].son||{}, d=el("section"), n=el("h3","",H.kisiler[x].ad);
+    d.style.borderTopColor=H.kisiler[x].renk;
+    d.append(n,...(b["liste basligi"]?[el("p","kim",b["liste basligi"])]:[]),sonListesi(b,gelen.setler[x])||"");return d;
+  }));
+  goster([el("p","kim",H.baslik),el("h2","","İkiniz de bitirdiniz"),k,
+    dugmeler(gonderDugmesi("Bunu arkadaşına gönder","“"+H.baslik+"” bitti, ikimizin sonu burada.",gelen.setler),listeye())]);
+}
+addEventListener("hashchange",acilis);
+acilis();

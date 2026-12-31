@@ -57,7 +57,7 @@ function oku(girdi){
   const h={kimlik:"",kisiler:{},oyunlar:{},resim:""}, bas={};
   const kosullar=[]; /* sonda denetlenir */
   let tur="", hedef=null, oyun=null, sahne=null, yazi=null, blok=null, no=0;
-  const kosul=(t,kendisi)=>{try{const k=kosulOku(t),n=oyun?oyun.sahneler.length:0;kosullar.push({sd,satir:no,kosul:k,oyun,sira:sahne&&tur!=="son"?n-1:n,kendisi});return k;}catch(e){hata(no,e.message);return null;}};
+  const kosul=(t,kendisi)=>{try{const k=kosulOku(t),n=oyun?oyun.sahneler.length:0;kosullar.push({sd,satir:no,kosul:k,oyun,sira:sahne&&tur!=="son"?n-1:n,kendisi,son:tur==="son"});return k;}catch(e){hata(no,e.message);return null;}};
   const yaziBaslat=()=>{yazi=[[]];blok=null;return yazi;};
 
   function alan(satir){
@@ -174,10 +174,11 @@ function oku(girdi){
       }
     });
   }
-  for(const {sd:d,satir,kosul,oyun:y,sira,kendisi} of kosullar) for(const p of kosul.flat()){
+  for(const {sd:d,satir,kosul,oyun:y,sira,kendisi,son} of kosullar) for(const p of kosul.flat()){
     if(!y){hata(satir,"Koşul yalnız bir # OYNA başlığının altında olur.",d);continue;}
     const [kim,ne]=p.sahne.includes(".")?p.sahne.split("."):["",p.sahne], baska=kim?h.oyunlar[kim]:y;
     if(!baska||kim===y.id){hata(satir,"“"+p.sahne+"”: “"+kim+"” oynanan başka bir kişi değil.",d);continue;}
+    if(kim&&son){hata(satir,"“"+p.sahne+"”: SON listesi yalnız kişinin kendi seçimlerine bakar.",d);continue;}
     const i=baska.sahneler.findIndex(o=>o.id===ne), o=baska.sahneler[i];
     if(!o){hata(satir,"“"+p.sahne+"” diye bir sahne yok.",d);continue;}
     if(kim){y.yabanci.add(p.sahne);if(!o.huyu)hata(satir,"“"+p.sahne+"” burada kullanılıyor ama o sahnenin “huyu” satırı yok.",d);}
@@ -210,6 +211,44 @@ function adKalibi(h){
     sahip:a=>sahip.get(adlar.find(x=>a.startsWith(x)))};
 }
 
-const Okuyucu={oku,ekDosyalar,uyar,ilkUyan,sayfalar,yabancilar,adKalibi,isik,RENKLER};
+/* ---- Sırayı bağlantıyla gönderme ----
+   Bağlantının sonu: kimlik.kişi.damga.seçimler (kişi başına son üçü yinelenir). Her seçim üç harf: iki sahnenin, biri seçeneğin sırası.
+   Damga, hikâye sonradan değiştiyse eski bağlantının yanlış okunmasını önler. */
+const kodla=t=>encodeURIComponent(t).replace(/\./g,"%2E");
+function damga(o){
+  let x=2166136261;
+  for(const c of o.sahneler.map(y=>y.id+":"+y.secenekler.map(z=>z.id)).join("|")) x=Math.imul(x^c.codePointAt(0),16777619)>>>0;
+  return x.toString(36).slice(-5).padStart(5,"0");
+}
+function bagla(h,setler){
+  return [kodla(h.kimlik),...Object.entries(setler).flatMap(([kim,s])=>{
+    const o=h.oyunlar[kim];
+    return [kodla(kim),damga(o),o.sahneler.map((x,i)=>s[x.id]?i.toString(36).padStart(2,"0")+x.secenekler.findIndex(c=>c.id===s[x.id]).toString(36):"").join("")];
+  })].join(".");
+}
+const bagKimligi=kod=>{try{return decodeURIComponent(kod.split(".")[0])}catch(e){return ""}};
+/* {kişi:{sahne:seçenek}} verir; bağlantı bozuksa "bozuk", hikâye değişmişse "eski". */
+function coz(h,kod){
+  const l=kod.split(".").slice(1), setler={};
+  if(!l.length||l.length%3) return "bozuk";
+  for(let i=0;i<l.length;i+=3){
+    let kim=""; try{kim=decodeURIComponent(l[i])}catch(e){}
+    const o=Object.hasOwn(h.oyunlar,kim)?h.oyunlar[kim]:null, s={};
+    if(!o||o.kapali||setler[kim]) return "bozuk";
+    if(l[i+1]!==damga(o)) return "eski";
+    const p=l[i+2].match(/^(?:[0-9a-z]{3})+$/)?l[i+2].match(/.{3}/g):[];
+    let once=-1;
+    for(const x of p){
+      const n=parseInt(x.slice(0,2),36), y=o.sahneler[n], c=y&&y.secenekler[parseInt(x[2],36)];
+      if(!c||n<=once) return "bozuk";
+      s[y.id]=c.id; once=n;
+    }
+    if(!p.length||(o.sahneSayisi&&p.length!==o.sahneSayisi)) return "bozuk";
+    setler[kim]=s;
+  }
+  return setler;
+}
+
+const Okuyucu={bagla,coz,bagKimligi,oku,ekDosyalar,uyar,ilkUyan,sayfalar,yabancilar,adKalibi,isik,RENKLER};
 if(typeof module!=="undefined"&&module.exports) module.exports=Okuyucu; else kok.Okuyucu=Okuyucu;
 })(this);
