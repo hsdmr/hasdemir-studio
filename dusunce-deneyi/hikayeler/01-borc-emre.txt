@@ -54,6 +54,7 @@ huyu: yemek
 
 ## METİN
 On gün geçiyor. Dükkânın üstündeki evdesin, soba yanıyor. Zarf ekmek dolabının üstünde duruyor.
+{riza.cay=sakacik} Yeni telefon ters duruyor. “O telefona bir yıllık çay içerdin,” demişti Rıza abi. Hesapladın, bir yılı da geçiyor.
 Saat dokuzda ablan arıyor. Her akşam arar, yemek yedin mi diye sorar. Sorduğu yemek değil. İki yıl önce bir kere daha batmıştın. O zaman annenizin bileziklerini sattı, üstüne kredi çekti.
 ---
 Bu akşam yemeği sormuyor.
@@ -132,6 +133,7 @@ yer: nermin
 huyu: isitiyor
 
 ## METİN
+{deniz.kepenk=abla & filiz.kepenk=kal} Bu sabaha kadar ablanla babanın takımlarını sildiniz. Ellerin hâlâ yağ kokuyor.
 Pazar öğleden sonra. Tıraş oldun, gömlek giydin, zarfı Deniz'e götürüyorsun. Alt katın kapısı açık. Ev sahibi Nermin Hanım paspas silkeliyor.
 “Emre, evladım,” diyor. “Kombi ısıtıyor mu bari?”
 Geçen kış ondan dört bin aldın, kombi bozuldu demiştin. Senin evinde soba var. Borusunu da onun rahmetli eşi takmıştı.
@@ -204,6 +206,7 @@ huyu: makine
 
 ## METİN
 Cuma, saat üç. Adam selam vermeden giriyor, tek tabureye oturuyor. Kendi dükkânında ayakta kalan sensin.
+{riza.pazartesi=sorar} Pazar günü kahvede seni sormuş, Rıza abi söyledi. O günden beri kapıya bakıyordun.
 “Yok,” diyorsun. “Haftaya.”
 Adam tezgâhtaki anahtar makinesine bakıyor. Babanındı, otuz bin eder. Sonra kolundaki saate bakıyor. O da babanın. Günde yedi dakika geri kalır.
 
@@ -240,6 +243,8 @@ huyu: ayir
 
 ## METİN
 Perşembe gecesi, saat on bir. Adam yarın gelecek. Zarf ekmek dolabının üstünde, bilgisayar bir kat aşağıda. On dört basamak.
+{deniz.kepenk=abla & filiz.kepenk=kablo} Kablosu ablanın çantasında. Çekmecede bir tane daha var. Bunu ablana söylemedin.
+{riza.pazartesi=sorar} Adam pazar günü kahvede seni sormuş, Rıza abi söyledi. Yolu biliyor artık.
 İçindeki ses bağırmıyor. Aklı başında bir adam gibi konuşuyor. “Yirmiyi adama verirsen Deniz'e bir şey kalmaz,” diyor. “Kırk yaparsan ikisine de yeter. Kötü bir şey mi bu?”
 
 ## SEÇENEK ayir
@@ -284,6 +289,7 @@ huyu: ver
 ## METİN
 Cuma günü Deniz'le yan yana yürüyorsunuz. Zarf Deniz'in çantasında. İki kere “Ben taşıyayım” diyecek oldun, ikisinde de sustun.
 Oto yıkamacının arkasında plastik bir masa, üstünde hesap makinesi. Adam Deniz'e uzun uzun bakıyor. Deniz zarfı çıkarıyor.
+{riza.pazartesi=sorar & riza.yabanci=cay} Rıza abi bu adama kahvede çay vermiş. İçmiş, parasını da ödemiş. Kötü biri olsa işin daha kolaydı.
 
 ## SEÇENEK ver
 yazı: Zarfı Deniz'den alıp adama kendin uzatırsın.
@@ -352,6 +358,7 @@ Deniz söylemiş. Kızman lazım. Ama o para, Rıza abinin kızının okul paras
 yazı: Sandalyeye oturursun. “Bir çay abi.”
 Kimse sana bakmıyor. Herkesin bakmadığını görüyorsun.
 Rıza abi çayı getiriyor. “Para yok,” diyor. “Çay var.”
+{riza.bez=kendi} Sonra masalara dönüyor. “Ben de çok kaybettim,” diyor. “Gençken. Tavlada.” Rıza abinin tavla oynadığını yirmi yılda bir kere görmedin.
 
 ## SEÇENEK kalk
 yazı: Dönüp çıkarsın.
@@ -490,9 +497,12 @@ huyu: ters
 Üç ay sonra. Deniz'le aynı kahvede, aynı masadasınız.
 {masa=al|tarih} Rıza abinin parasından on iki bin geri gitti. Kızının kaydına üç hafta var.
 {masa=birak} Rıza abinin kızı güze okula yazılıyor. Parası çekmecede duruyor.
+{masa=birak & riza.verdin=biraktim} Kızının kâğıdını paranın arasında bile bile bırakmış. Geçenlerde söyledi.
 {bardak=otur|ara} Sen girince okey taşları artık durmuyor.
 {bardak=kalk} Buraya aylar sonra ilk kez girdin. Rıza abi hiçbir şey demeden sandalyeni çekti.
 {arka=soyle|damat|denize} Sabahları sandalyeleri hâlâ sen indiriyorsun.
+{arka=soyle|damat|denize & riza.arka=anahtar} Kapıyı da sen açıyorsun. Herkes sana anahtar yaptırır, Rıza abi anahtar verdi.
+{filiz.imza=ara} Bazı akşamlar ablanı sen arıyorsun. “Yemek yedin mi?” diyorsun. O da havadan söz ediyor.
 {deniz.zarf=al} Deniz'e her ay iki bin veriyorsun. Kaldı on dört.
 {deniz.zarf!=al} Deniz'e her ay iki bin veriyorsun. Kaldı otuz dört.
 {deniz.imza=imzala|beraber} Dışarıdaki üç adam kapandı. Banka taksiti üç aydır gününde.
@@ -513,6 +523,7 @@ yazı: Öyle kalsın. Bir şey demezsin.
 {deniz.son=bak} “Bakabilir miyim?” diyor Deniz. Elini telefonun üstüne koyuyorsun. Bir saniye. Sonra çekiyorsun. Alıyor, sana bakıyor, geri veriyor. Çevirdi mi, göremedin.
 {deniz.son=bugun} “Peki bugün nasıl?” diyor Deniz. “Bugün zor,” diyorsun. Herkes kırk biri soruyor, bugünü ilk o sordu. Telefonu yine de söylemiyorsun.
 {deniz.son=seker} Deniz çayına bakıyor. Şekerler yerinde. “O gün üç tane atmıştın,” diyor. “Yalan söylerken.” “Bugün atmadım,” diyorsun. “Artık biliyorum çünkü.”
+{riza.son=sor} “Emre, bugün nasıl?” diyor biri. Rıza abi, omzunda bez. “Bugün de olursa kırk iki,” diyorsun.
 
 ## SEÇENEK goster
 yazı: Telefonu çevirip Deniz'e doğru itersin.
@@ -533,6 +544,7 @@ Bugün yaptığın en zor iş buydu. Karşında oturan insanın haberi yok.
 yazı: “Bu ikinci sayışım. İlki otuz üçte bitti.”
 Deniz bardağını bırakıyor. Yüzü düşecek diye bekliyorsun.
 “Kırk bir, otuz üçten büyük,” diyor sonunda.
+{riza.son=veresiye} Rıza abi veresiye defterini açmış, çaylarını silecek. “Silme abi,” diyorsun. “Ödeyeceğim.”
 Telefon ters duruyor. Sıra ona da gelecek, ama önce çayını içiyorsun.
 
 

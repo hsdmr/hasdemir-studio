@@ -12,18 +12,23 @@ süre: Kişi başına yaklaşık altı dakika
 resim: sokak.svg
 dosya: 01-borc-deniz.txt
 dosya: 01-borc-emre.txt
+dosya: 01-borc-filiz.txt
+dosya: 01-borc-nermin.txt
+dosya: 01-borc-riza.txt
 
 // ON TUR (herkesin hikâyesinde tam on sahne olur, aynı sırada, aynı günlerde)
-//  1 kahvede telefon        deniz.telefon    emre.zarf
-//  2 on gün sonra, akşam    deniz.asansor    emre.dokuz
-//  3 cumartesi gecesi       deniz.kepenk     emre.kepenk
-//  4 pazar, alt kat         deniz.kapi       emre.kombi
-//  5 aynı gün, mutfak       deniz.zarf       emre.mutfak
-//  6 cuma                   deniz.anahtar / bos / kapandi / kart / kagit    emre.cuma / persembe / yikamaci
-//  7 iki hafta sonra, kahve deniz.riza       emre.masa / bardak / arka
-//  8 Filiz abla anlatıyor   deniz.simit      emre.abla
-//  9 pazar yemeği           deniz.imza       emre.imza
-// 10 üç ay sonra            deniz.son        emre.son
+//  1 kahvede telefon         deniz.telefon  emre.zarf    filiz.telefon  nermin.defter  riza.cay
+//  2 on gün sonra, akşam     deniz.asansor  emre.dokuz   filiz.asansor  nermin.pusula  riza.cekmece
+//  3 cumartesi gecesi        deniz.kepenk   emre.kepenk  filiz.kepenk / gece  nermin.hamur  riza.mac
+//  4 pazar                   deniz.kapi     emre.kombi   filiz.kahve    nermin.borek   riza.yabanci
+//  5 aynı gün (Rıza: ertesi) deniz.zarf     emre.mutfak  filiz.uyku     nermin.kombi   riza.pazartesi
+//  6 cuma                    deniz.anahtar / bos / kapandi / kart / kagit    emre.cuma / persembe / yikamaci
+//                            filiz.persembe / kart / cuma    nermin.zarf / minder / liste / ogul    riza.cuma
+//  7 iki hafta sonra         deniz.riza     emre.masa / bardak / arka
+//                            filiz.pazar / esik    nermin.emlakci    riza.verdin / bez / arka
+//  8 Filiz abla anlatıyor    deniz.simit    emre.abla    filiz.simit    nermin.dert    riza.iki_kisi / kiz / veresiye / sandalye
+//  9 pazar yemeği            deniz.imza     emre.imza    filiz.imza     nermin.pazar   riza.pazar
+// 10 üç ay sonra             deniz.son      emre.son     filiz.son      nermin.son     riza.son
 
 // DEĞİŞMEYEN OLAYLAR (kimse seçimiyle bunları bozamaz, yoksa iki hikâye birbirini tutmaz)
 // Emre zarfı kahvede vermez, o pazar Deniz'in mutfağına götürür, cumayı da orada söyler.
@@ -99,17 +104,3 @@ soluk: #1f4660
 düğme: #b3dcf6
 duvar: #68aad3
 cam: #336b8e
-
-
-// Daha yazılmamış hikâyeler. "kapalı" satırı kartı seçilmez yapar.
-# OYNA filiz
-özet: Kardeşini koruyorsun. Onu başkalarından mı, başkalarını ondan mı?
-kapalı: Hikâyesi yazılıyor
-
-# OYNA nermin
-özet: Alt kattaki ev sahibi. Kira iki aydır gelmiyor, sormak ayıp mı?
-kapalı: Hikâyesi yazılıyor
-
-# OYNA riza
-özet: Kahveci. Kapına biri geliyor, çekmecedeki para kızının.
-kapalı: Hikâyesi yazılıyor

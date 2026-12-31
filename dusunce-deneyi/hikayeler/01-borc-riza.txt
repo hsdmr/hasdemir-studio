@@ -1,0 +1,542 @@
+// Borç Meselesi: Rıza abinin hikâyesi. "sen" = Rıza abi. Ortak bilgiler ve on turun sırası 01-borc-meselesi.txt içinde.
+// deniz.xxx, emre.xxx ... koşulları: o kişinin hikâyesi bitirildiyse oradaki seçim, bitirilmediyse o kişinin huyu.
+
+# OYNA riza
+özet: Kahveci. Kapına biri geliyor, çekmecedeki para kızının.
+tanıtım: Kahvende herkesin derdini duyarsın, kimseye taşımazsın. Bu sefer dert senin çekmecene kadar geliyor.
+tanıtım: On sahne, on seçim. Doğru cevap yok, puan yok.
+süre: Yaklaşık altı dakika
+sahne sayısı: 10
+yer: kahve
+
+
+# SAHNE cay
+ad: İki çay
+yer: kahve
+huyu: karisma
+
+## METİN
+Akşamüstü. Köşe masada Deniz ile çilingir Emre oturuyor. Yirmi yıldır aynı masa. Emre masaya yepyeni bir telefon koymuş.
+“Oo, işler açıldı demek,” diyorsun geçerken. Şaka diye söyledin. Deniz gülmüyor.
+{deniz.telefon=sor} Biraz sonra Emre çayını yarım bırakıp kalkıyor. Vallahi diyerek kalkan adam, borçlu adamdır.
+{deniz.telefon=sus} Emre havadan söz ediyor. Hava güzel. Güzel havadan kimse böyle dertli bahsetmez.
+{deniz.telefon=gec} Emre Deniz'in fotoğrafını çekiyor. Deniz gülüyor, sonra yüzü eski yerine dönüyor.
+{deniz.telefon=kira} Emre çayına üç şeker atıyor. On beş yıldır şekersiz içer.
+Bardakları topluyorsun. Yirmi beş yıldır bardak toplarsın. Kimin ne derdi var, bardağın dibinden anlaşılır.
+
+## SEÇENEK otur
+yazı: Deniz tek kalınca karşısına oturursun.
+“Bir şey mi var evladım?”
+“Yok abi.”
+“Yok,” diyorsun sen de. Bir dakika karşılıklı yok diye oturuyorsunuz. Sonra ocakta su taşıyor.
+
+## SEÇENEK sakacik
+yazı: “O telefona bir yıllık çay içerdin Emre,” dersin.
+Yan masa gülüyor. Emre de gülüyor. Deniz telefona bakıyor.
+Şaka yerini buldu. Nereye değdiğini sonra düşünüyorsun, kepengi indirirken.
+
+## SEÇENEK karisma
+yazı: Karışmazsın. Masayı silersin.
+Kahvecinin birinci kuralı. Duyarsın, taşımazsın.
+Bu kuralı baban koymuştu. İkinci bir kural koymadı. Duyduğunla ne yapacağını söylemedi.
+
+
+# SAHNE cekmece
+ad: Yurt, kitap, yol
+yer: kahve
+huyu: hazir
+
+## METİN
+On gün geçiyor. Gece kahve boş. Çekmecenin dibindeki zarfı çıkarıp sayıyorsun. Otuz bin, binerden otuz deste. Üç yıldır her hafta biraz.
+Arasında kızının kâğıdı var. Kendi yazısı. “Yurt, kitap, yol. Toplamı otuz bin.” Altını iki kere çizmiş, gülen bir yüz koymuş. Güze üniversiteye yazılacak.
+---
+Telefon çalıyor. O.
+“Baba, bir şey soracağım. Para tamam mı? Tamam değilse ben yazın çalışırım, sıkıntı değil.”
+
+## SEÇENEK hazir
+yazı: “Tamam. Çekmecede duruyor.”
+“Gerçekten mi?” Sesi çocuk sesi oluyor.
+“Gerçekten.”
+Kapatınca zarfı bir daha sayıyorsun. Söz verince para daha ince geliyor insana.
+
+## SEÇENEK calis
+yazı: “Yine de çalış yazın. Zararı olmaz.”
+“Olmaz,” diyor. Biraz bozuluyor, belli etmiyor.
+Sen on iki yaşında bu kahvede bardak yıkıyordun. Kızın yıkamasın diye biriktirdin. Yine de çalış dedin. Kendine şaşıyorsun.
+
+## SEÇENEK say
+yazı: “Dur, sayayım.” Telefonda sayarsın.
+“Bir, iki…” Kızın gülüyor, seninle sayıyor. On beşte karıştırıp baştan alıyorsunuz.
+Otuzda ikiniz de susuyorsunuz.
+“Baba,” diyor. “Üç yıl sürmüş bu.” Sen ona süresini hiç söylememiştin.
+
+
+# SAHNE mac
+ad: Maç gecesi
+yer: kahve
+huyu: supur
+
+## METİN
+Cumartesi. Televizyonda maç var, kahve dolu. Masalarda çay, bardak altı, bahis kuponu.
+Gol oluyor, yarısı bağırıyor, yarısı kâğıdına bakıyor. Eskiden gol olunca herkes aynı yere bakardı.
+Emre yok. Maçı hiç kaçırmazdı.
+---
+On ikiye doğru kepengi indirip eve yürüyorsun. Emre'nin dükkânının önünden geçiyorsun. Kepengin altından mavi bir ışık vuruyor.
+{deniz.kepenk=vur|ara} Köşede Deniz duruyor, sırtı duvarda. Seni görmüyor.
+{deniz.kepenk=git} Deniz karşıdan geliyor, sana selam vermeden geçiyor. Yirmi yıldır ilk kez.
+{deniz.kepenk=abla} Kepenk yarıya kadar açık. İçeriden üç kişinin sesi geliyor, biri Filiz. Bağırmıyorlar. Bağırsalar iyiydi.
+
+## SEÇENEK supur
+yazı: Kahveye dönersin. Yerdeki kuponları süpürürsün.
+Elli iki kupon. Sayıyorsun, çünkü elin saymaya alışık.
+Çöp poşetini bağlarken düşünüyorsun. Bunları sen satmıyorsun. Senin masanda dolduruluyorlar.
+
+## SEÇENEK gec
+yazı: Geçip gidersin.
+İçeride ne olduğunu biliyorsun. Bildiğini kimseye söylemezsin. Kural bu.
+Eve varınca ayakkabını çıkarırken bağcığın düğüm oluyor. On dakika uğraşıyorsun. Kuralın kendisi gibi, açılmıyor.
+
+## SEÇENEK tik
+yazı: Kepenge bir kere, hafifçe vurursun. Sonra yürürsün.
+Durup beklemiyorsun. Biri geçti, duysun yeter.
+Köşeyi dönerken arkana bakıyorsun. Işık hâlâ mavi. Ama bir an titredi gibi geldi sana.
+
+
+# SAHNE yabanci
+ad: Çilingiri soran adam
+yer: kahve
+huyu: bilmem
+
+## METİN
+Pazar öğleden sonra. İçeri tanımadığın bir adam giriyor. Botları ıslak, deterjan kokuyor. Oto yıkamacıdan.
+“Çilingir Emre buralarda mı oturur?”
+O sırada camdan Emre geçiyor. Tıraş olmuş, gömlek giymiş, Deniz'in apartmanına doğru yürüyor. Gömleğinin cebinde bir zarf.
+Adamın sırtı cama dönük. Görmedi.
+
+## SEÇENEK bilmem
+yazı: “Bilmem.”
+“Mahallede değil mi bu dükkân?”
+“Kahve burası,” diyorsun. “Çay ister misin?”
+İstemiyor. Çıkarken masaya bir bozukluk bırakıyor. Çay içmedi ki. O parayı almıyorsun, kasanın kenarında duruyor. Rahatsız ediyor seni.
+
+## SEÇENEK kimsin
+yazı: “Sen kimsin?”
+“Alacaklıyım,” diyor adam. Sakin söylüyor. “O bilir.”
+“Ne kadar?”
+“Cumaya yirmi. Cumadan sonra başka.”
+Sormaman lazımdı. Artık biliyorsun. Bilmek de bir çeşit taşımak.
+
+## SEÇENEK cay
+yazı: Önüne bir çay koyarsın. “İç, anlat.”
+Adam şaşırıp oturuyor. “Benim de çocuğum var,” diyor. “Ben de birine borçluyum.”
+Çayını içip parasını veriyor. Sen o adamı kötü biri sanıyordun. İşin kötü yanı da bu, değilmiş.
+
+
+# SAHNE pazartesi
+ad: Ayakta çay
+yer: kahve
+huyu: ikram
+
+## METİN
+Pazartesi sabahı daha sandalyeler masanın üstünde, Emre geliyor. Dünkü gömlek üstünde, buruşmuş.
+{deniz.zarf=al} Omuzları inik ama rahat. “Dün bir borcumu verdim abi,” diyor. “Yarısını.” Sonra camdan sokağa bakıyor, biri geliyor mu diye.
+{deniz.zarf=geri} Eli göğüs cebinde, üstünden ayırmıyor. Zarf hâlâ orada. İnsan parasını böyle tutmaz, ateş tutar gibi tutuyor.
+{deniz.zarf=emanet} “Param Deniz'de duruyor abi,” diyor. Gülerek söylüyor. Gülmesi çayın yarısında bitiyor.
+{deniz.zarf=kac} “Bir kâğıda yazdık,” diyor. “Dokuz satır.” Neyin satırı, demiyor. Sen de sormuyorsun.
+Çayını ayakta içiyor. Şekersiz.
+---
+{yabanci=kimsin} Yirmi, cumaya. Dilinin ucunda.
+{yabanci=cay} O adamın da çocuğu varmış. Emre'ye bunu söylesen ne olur, bilmiyorsun.
+Bardağı tezgâha bırakıyor, elini cebine atıyor.
+
+## SEÇENEK ikram
+yazı: “Bu benden.”
+“Olmaz abi.”
+“Oldu.”
+Emre cebinden çıkardığı bozuklukları tezgâha yine de koyuyor. “Bugün ödeyebildiğim bir şey olsun,” diyor. O parayı nereye koyacağını şaşırıyorsun.
+
+## SEÇENEK sorar
+yazı: “Dün bir adam seni sordu.”
+Bardak tabağa değiyor, ince bir ses.
+“Ne dedin?”
+{yabanci=bilmem} “Bilmem dedim.”
+{yabanci=kimsin} “Kim olduğunu sordum.”
+{yabanci=cay} “Çay verdim.”
+“Sağ ol abi,” diyor. “Bir daha gelirse söyle bana.” Kapıdan çıkarken sağa bakıyor, sola bakıyor, sonra yola.
+
+## SEÇENEK deftere
+yazı: Çayı veresiye defterine yazarsın.
+“Emre, bir çay.”
+“Yaz abi,” diyor. Yüzü aydınlanıyor.
+Veresiye yazdığın adam yarın da gelir. Yazmadığın adam, bir gün gelmez.
+
+
+# SAHNE cuma
+ad: Camın önü
+yer: kahve
+huyu: bak
+
+## METİN
+Cuma. Ocağın başından sokağı görürsün. Yirmi beş yıldır televizyonun bu cam.
+{deniz.zarf=al & emre.cuma=makine} İki adam Emre'nin dükkânından anahtar makinesini çıkarıyor. Babasının makinesi. Emre kapıyı tutuyor onlara, zor geçmesinler diye.
+{deniz.zarf=al & emre.cuma=saat} Emre öğlen gelip saati soruyor. Kolunda saati yok. Babasınınki. “Tamirde,” diyor.
+{deniz.zarf=al & emre.cuma=haftaya} Karşı kaldırımda bir araba, motoru çalışıyor. İçindeki adamı tanıyorsun, ıslak botlar. İki saat duruyor, gidiyor.
+{deniz.zarf=geri & emre.persembe=ayir|kasa} Gece kepenginin altından yine o mavi ışık vurdu. Bugün dükkânı hiç açmadı.
+{deniz.zarf=geri & emre.persembe=abla} Dün gece on birde Filiz'i sokakta gördün, koşar gibi yürüyordu. Bugün Emre'nin elleri cebinde değil. Boş, ama rahat.
+{deniz.zarf=geri & emre.persembe=yuru} Bütün gece uyumamış, belli. Kahveye giriyor, bir bardak su içip çıkıyor.
+{deniz.zarf=emanet} Emre ile Deniz oto yıkamacıdan dönüyor. Deniz bir kaldırımda, Emre öbüründe. Aynı anda köşeyi dönüyorlar.
+{deniz.zarf=kac} Emre ile Deniz oto yıkamacıdan dönüyor, yan yana. Bir kapının önünde durup gülüyorlar. Sonra ikisi birden susuyor.
+
+## SEÇENEK bak
+yazı: Bakarsın. Kimseye bir şey demezsin.
+Akşam masalardan biri “Emre'de bir hâl var,” diyor.
+“Hava değişti,” diyorsun.
+Bir çay daha koyuyorsun. Dertli laf, sıcak çayla yatışır. Yatışır da gitmez.
+
+## SEÇENEK kizina
+yazı: Kızını ararsın. Sebepsiz.
+“Baba, bir şey mi oldu?”
+“Yok. Sesini duyayım dedim.”
+“Sen hiç böyle aramazsın,” diyor. İyi çocuk. Kimin kızı olduğunu biliyor.
+
+## SEÇENEK masa
+yazı: O akşam köşe masayı kimseye vermezsin.
+İki kişi gelip oturmak istiyor. “Dolu,” diyorsun. Boş.
+Kapanana kadar dolu diyorsun. Gelmiyorlar. Sandalyeleri kaldırırken o ikisini en sona bırakıyorsun.
+
+
+# SAHNE verdin
+ad: Tomar
+yer: kahve
+koşul: deniz.riza=sen|verme
+huyu: unuttum
+
+## METİN
+İki hafta sonra Emre senden otuz bin istiyor. “Dükkânın kirası birikti abi.” Para tam o kadar. Çekmecede.
+{deniz.riza=sen} Ertesi gün Deniz'e sordun. “Sen bilirsin abi,” dedi. Bildiği bir şey vardı. Bunu söylerken yere baktı.
+{deniz.riza=verme} Ertesi gün Deniz'e sordun. “Verme işte abi,” dedi, sebep yok. Kavga ettiler, dedin kendine. Öyle demek kolayına geldi.
+---
+Akşam tomarı önüne koyuyorsun.
+{emre.masa=al} Emre sayıyor. Paranın arasından kızının kâğıdını çekip uzatıyor. “Bu kalmış abi.” Parayı alıyor, eli titriyor.
+{emre.masa=tarih} Kızının kâğıdının arkasına beş tarih yazıp imza atıyor, geri veriyor. “Ben bunu istemedim ki,” diyorsun.
+{emre.masa=birak} Parayı geri itiyor. Kızının kâğıdını gösteriyor. “Bu kızının.” “E kira?” diyorsun. “Hallederim,” diyor.
+O gidince kâğıt elinde kalıyor. Yurt, kitap, yol. Gülen bir yüz. Bu kâğıt paranın arasında nasıl kaldı?
+
+## SEÇENEK unuttum
+yazı: Unuttun.
+Üç yıldır orada duruyordu, gözün alışmış.
+Kendine böyle diyorsun. Oysa bu gece parayı iki kere saydın. Kâğıt ikisinde de elindeydi.
+
+## SEÇENEK biraktim
+yazı: Bile bile bıraktın. Görsün istedin.
+Söylemedin, sormadın, bir kâğıdı konuşturdun.
+{emre.masa=birak} O da dinledi. Senin yerine kızın istedi parayı, kızın geri aldı.
+{emre.masa!=birak} O da dinledi, yine aldı. Kızmaya hakkın var mı, bilmiyorsun. Söylememiştin ki.
+
+## SEÇENEK alacaktim
+yazı: Son anda alacaktın. Yetişemedin.
+Emre zaten uzanmıştı. İnsan verirken geri çekemiyor elini. Ayıp olur.
+Ayıp olmasın diye kızının okulunu tezgâha koydun. Bunu cümle hâlinde düşününce oturuyorsun.
+
+
+# SAHNE bez
+ad: Katlanan bez
+yer: kahve
+koşul: deniz.riza=soyle
+huyu: maca
+
+## METİN
+İki hafta sonra Emre senden otuz bin istiyor. “Dükkânın kirası birikti abi.” Para tam o kadar. Çekmecede.
+Ertesi gün Deniz'e soruyorsun. “Verme abi,” diyor. “Kira yok, kumar oynuyor.”
+Omzundaki bezi alıp katlıyorsun. Bir daha katlıyorsun. Yan masada biri dinliyor. Bir saate kalmadan bütün kahve biliyor.
+---
+Emre içeri giriyor. Okey taşları duruyor. “Deniz'e sordum,” diyorsun, alçak sesle. “Kira yokmuş.”
+{emre.bardak=otur} Sandalyeye oturuyor. “Bir çay abi.” Çayı koyuyorsun. “Para yok,” diyorsun. “Çay var.”
+{emre.bardak=kalk} Dönüp çıkıyor. Ardından taşlar yeniden başlıyor. O sesi ilk kez sevmiyorsun.
+{emre.bardak=ara} Kapıya çıkıp birini arıyor. Sonra geri dönüp oturuyor. Kolay bir şey yapmadı.
+
+## SEÇENEK maca
+yazı: Dönüp masalara “Sıra kimde?” dersin.
+Taşlar yeniden başlıyor. Kimse bir şey sormuyor.
+Bu kahvede çok laf kestin böyle. Bugünkünü keserken elinde bezin vardı, hâlâ katlı.
+
+## SEÇENEK masalara
+yazı: “Bu burada kalacak,” dersin masalara. “Kapının dışına çıkmayacak.”
+Biri “Hangi laf Rıza abi?” diyor.
+“O laf,” diyorsun.
+Kahvede duyulan laf kapının dışına zaten çıkmıştır. Sen onu bugün ilk kez durdurmaya çalıştın. Baban bu kuralı böyle öğretmemişti.
+
+## SEÇENEK kendi
+yazı: “Ben de çok kaybettim,” dersin yüksek sesle. “Gençken. Tavlada.”
+Doğru değil. Hiç oynamadın.
+Masalardan biri “Ben de,” diyor. Sonra bir başkası. Onlarınki doğru. Taşlar uzun süre başlamıyor.
+
+
+# SAHNE arka
+ad: Bir saat kilit
+yer: kahve
+koşul: deniz.riza=emre
+huyu: altida
+
+## METİN
+İki hafta sonra Emre senden otuz bin istiyor. “Dükkânın kirası birikti abi.” Para tam o kadar. Çekmecede.
+Deniz'e soruyorsun. “Akşam Emre'yle geliriz,” diyor. “O anlatsın.”
+Arka masadalar. Bir saattir kilit anlatıyor. Kira daha bir kere geçmedi. Sen de bekliyorsun. Beklemeyi bilirsin.
+---
+{emre.arka=soyle} Montunun tek kolunu giymiş, ayakta. “Abi, o kira yok,” diyor.
+{emre.arka=damat} Çıkıp gidiyorlar. İki dakika sonra kapıda, tek başına. “Kira yok abi.”
+{emre.arka=denize} Önce Deniz'e bakarak söylüyor. Sonra sana dönüyor, bir daha söylüyor. “Abi, o kira yok.”
+“Biliyorum,” diyecektin. Diyorsun da. Otuz bini vermeyeceksin. Ama elin boş da göndermek istemiyorsun.
+“Otuz bin yok,” diyorsun. “Sabah altıda gel, sandalyeleri indir, yevmiyeni al.”
+
+## SEÇENEK altida
+yazı: “Altıda gelmezsen altıyı beş geçe ararım.”
+“Gelirim abi,” diyor.
+O gece uyuyamıyorsun. Beşte kalkıp kahveye gidiyorsun. Gelmezse ne yaparım diye değil. Gelirse ne derim diye.
+
+## SEÇENEK anahtar
+yazı: Kahvenin yedek anahtarını verirsin.
+Emre anahtara bakıyor. “Bunu ben yapmıştım,” diyor. On yıl önce.
+“Kendin aç,” diyorsun.
+Eve yürürken cebin hafif. Çekmecedeki otuz bin aklına geliyor. Bir an duruyorsun, sonra yürümeye devam ediyorsun.
+
+## SEÇENEK yevmiye
+yazı: “Yevmiyen benim çırağın yevmiyesi. Fazlası yok.”
+Emre gülümsüyor. İki haftadır ilk kez gerçekten.
+“Fazlası lazım değil abi,” diyor.
+Fazlasını isteseydi vermeyecektin. İstemedi diye sevindin. İkisini aynı anda düşünmek yoruyor insanı.
+
+
+# SAHNE iki_kisi
+ad: Kapıda iki kişi
+yer: kahve
+koşul: deniz.riza=sen|verme & deniz.simit=bende
+huyu: parayi
+
+## METİN
+Akşam Deniz ile Filiz beraber giriyor. İkisi de oturmuyor. Filiz çantasının sapını iki eliyle tutuyor.
+“Rıza abi,” diyor Deniz. “O kira yoktu.”
+“Ben de biliyordum,” diyor Filiz. “Limon seçerken.”
+{filiz.pazar=bana} “Bir aksilik olursa bana gel demiştim ya. Aksilik bu işte.”
+{filiz.pazar!=bana} “Sağ ol demiştim bir de sana.”
+---
+{emre.masa!=birak} Otuz bin gitti. Kızının üç yılı.
+{emre.masa=birak} Emre almamıştı. Para çekmecede. Yine de canın yanıyor.
+İkisi de senin kızmanı bekliyor. Kızmanı istiyorlar bile denebilir.
+
+## SEÇENEK parayi
+yazı: “Sana sorduğumda niye demedin Deniz?”
+“Kendimden utandım,” diyor. “Onu ele vermek gibi geldi.”
+“Bende de para vardı,” diyorsun. “Kızımın.”
+Deniz başını kaldıramıyor. O cümleyi kuramayan bir sen değilmişsin. Bunu öğrenmek seni rahatlatmıyor.
+
+## SEÇENEK oturun
+yazı: “Oturun,” dersin. “Üç çay.”
+Oturuyorlar. Kimse içmiyor.
+“Ben de anladım aslında,” diyorsun. “Deniz'in yüzünden.” İkisi birden sana bakıyor. O masada artık bilip de susmayan kimse yok.
+
+## SEÇENEK kizim
+yazı: “Kızıma ne diyeceğimi bir bilsem.”
+Filiz çantasını açıyor. “Kapat o çantayı,” diyorsun.
+“Bu mahallede herkes bana çantayı kapattırıyor,” diyor Filiz.
+Gülüyorsun, istemeden. Kızın ne diyeceğini sen hâlâ bilmiyorsun.
+
+
+# SAHNE kiz
+ad: Hafta sonu
+yer: kahve
+koşul: deniz.riza=sen|verme & deniz.simit!=bende
+huyu: yolda
+
+## METİN
+Cumartesi kızın geliyor. Tezgâhın arkasına geçip bardakları kuruluyor, çocukken yaptığı gibi.
+“Baba, listeyi temize çekeceğim,” diyor. “Kâğıt nerede?”
+{emre.masa=tarih} Kâğıt cebinde. Arkasında Emre'nin beş tarihi.
+{emre.masa=al} Kâğıt cebinde. Emre geri vermişti.
+{emre.masa=birak} Kâğıt çekmecede, parayla beraber.
+{filiz.pazar=kiz} “Filiz abla beni sormuş sana,” diyor. “Kaydımı. Ne tatlı kadın.” O gün Filiz'in yüzü niye öyle düşmüştü, düşünüyorsun.
+{filiz.pazar=bana} Aklına Filiz'in lafı geliyor. “Bir aksilik olursa bana gel.” Ne aksiliği?
+---
+Emre camın önünden geçiyor, el sallıyor. Kızın da ona el sallıyor.
+
+## SEÇENEK yolda
+yazı: “Evde kalmış,” dersin.
+“Tamam,” diyor. Yeni bir kâğıt alıyor, baştan yazıyor. Yurt, kitap, yol. Sayıyı yazmadan önce sana bakıyor.
+“Aynı mı baba?”
+“Aynı,” diyorsun.
+
+## SEÇENEK goster
+yazı: Kâğıdı çıkarır, önüne koyarsın.
+{emre.masa=tarih} Çeviriyor, tarihleri görüyor. “Bu ne?” “Birine verdim,” diyorsun. “Geri gelecek.” Tarihlere bakıyor, son tarihe. “Kayıttan bir hafta önce,” diyor. “Düşünmüş.”
+{emre.masa=al} “Biraz buruşmuş,” diyor. “Birinin eline geçti,” diyorsun. “Parayla beraber.” Başka soru sormuyor. Bardağı üçüncü kez kuruluyor.
+{emre.masa=birak} “Birine veriyordum,” diyorsun. “Almadı.” “Kim?” Söylemiyorsun. Kızın camdan dışarı bakıyor. Bildi mi, bilmedi mi, sormuyorsun.
+
+## SEÇENEK el
+yazı: “Emre'ye niye el salladın?”
+“Çocukken bisikletimin kilidini açmıştı,” diyor. “Anahtarını kaybetmiştim. Para almadı.”
+Sen bunu bilmiyordun. Bir bardak alıp sen de kurulamaya başlıyorsun. Bu mahallede kimin kime ne borcu var, artık karıştırıyorsun.
+
+
+# SAHNE veresiye
+ad: Yarısı kalmış çay
+yer: kahve
+koşul: deniz.riza=soyle
+huyu: yaz
+
+## METİN
+Birkaç gün geçiyor. Kahvede hâlâ alçak sesle konuşuluyor.
+{emre.bardak=kalk} Emre gelmiyor. Köşe masada tek sandalye duruyor, Deniz de gelmiyor. Öbür sokaktan geçtiğini çırak söyledi.
+{emre.bardak!=kalk} Emre her akşam geliyor. Köşeye değil, kapıya yakın oturuyor. Her an kalkacakmış gibi.
+{filiz.esik=biliyordum} Filiz kapıya gelmişti. “Biliyordum,” dedi, başka bir şey demedi. O lafı günlerdir taşıyorsun.
+{filiz.esik=utandim} Filiz kapıya gelmişti. “Utandım,” dedi. Siz de utandınız. Mahallede utanan çok, oynayan bir kişi.
+{filiz.esik=sorsaydin} Filiz “Bana sorsaydın ya,” demişti. Ona sorulmaz, yüzünden okunur. Okudun, yine de sormadın.
+Bir müşteri fısıldıyor. “Borcunu yazdın mı onun, Rıza abi?”
+
+## SEÇENEK yaz
+yazı: Veresiye defterini önüne koyarsın. “Bak, on bir çay.”
+“On bir çay borçlu,” diyorsun. “Yirmi yıldır her birini öder.”
+Müşteri defteri kapatıyor. Fısıldamak o akşam bitmiyor. Ama sesleri artık seni kesmek için yükseltiyorlar.
+
+## SEÇENEK sandalye
+yazı: Köşe masanın ikinci sandalyesini yerine koyarsın.
+{emre.bardak=kalk} Boş kalıyor. İki hafta boş kalıyor. Çırak kaldıracak oluyor, “Dursun,” diyorsun.
+{emre.bardak!=kalk} Ertesi akşam Emre kapıdan giriyor, sandalyeye bakıyor. Köşeye oturuyor. Kimse bir şey demiyor.
+
+## SEÇENEK ben
+yazı: “Ben de az kaldı veriyordum,” dersin. “Sormasam.”
+Müşteri bir şey diyecek oluyor, demiyor.
+Sormanın utanılacak yanı yok, diye geçiriyorsun içinden. Soruyu duyanların bakışından utanılıyor. O bakışı sen de değiştirememiştin.
+
+
+# SAHNE sandalye
+ad: Saat altı
+yer: kahve
+koşul: deniz.riza=emre
+huyu: cay
+
+## METİN
+Bir haftadır sabahları Emre sandalyeleri indiriyor. Altıya beş kala kapıda. Bir kere geç kalmadı.
+{filiz.esik!=utandim} Dün Filiz köşeden bakıyordu. Seni görünce gülümsedi, içeri girmedi.
+{filiz.esik=utandim} Dün Filiz köşeden bakıyordu. “O zaman ben de utanayım,” demiştin ona. Bu sefer ikiniz de utanmıyordunuz.
+Emre sandalyeleri dört dört indiriyor. Eskiden böyle yapardı babası, dükkândaki raflarda. Aynı sıra, aynı ses.
+---
+İş bitince tezgâhın önünde duruyor. Yevmiyesini bekliyor. Cebinden bir kâğıt çıkarıp bir şey yazıyor.
+“O ne?” diyorsun.
+“Bugün,” diyor.
+
+## SEÇENEK cay
+yazı: Parayı bardağın altına koyup çayla verirsin.
+“Bardağın altını kaldırınca düşüyor abi,” diyor.
+“Düşmesin diye oraya koyuyorum,” diyorsun.
+Gülüyor. Eline para vermek ayıp geliyordu sana. O da almaktan utanıyordu. Bardak ikisine de iyi geldi.
+
+## SEÇENEK el
+yazı: Eline sayarsın. Beş kâğıt.
+“Say,” diyorsun.
+“Abi, biliyorum sayısını.”
+“Say sen.”
+Sayıyor, sesli. Beşte duruyor, cebine koyuyor.
+İkiniz de rahatlıyorsunuz. Sayılan paranın lafı olmaz.
+
+## SEÇENEK baban
+yazı: “Babanı tanırdım,” dersin.
+“Biliyorum abi.”
+“Ben de babamın yanında indirirdim bunları.”
+Emre durup sandalyelere bakıyor. “Babana kızar mıydın?” diyor. Bu soruyu yirmi beş yıldır kimse sormamıştı. “Her sabah,” diyorsun.
+
+
+# SAHNE pazar
+ad: Pazar telefonu
+yer: kahve
+huyu: birine
+
+## METİN
+Pazar akşamı kızın arıyor. Sesi neşeli. Yurttan oda arkadaşı bulmuş, konuşmuşlar.
+{deniz.riza=sen|verme & emre.masa!=birak} Çekmece boş. İçinde bir lastik, bir de kalem var.
+{deniz.riza=sen|verme & emre.masa=birak} Para çekmecede. Emre bir ay önce “Bu kızının,” deyip geri itmişti.
+{deniz.riza=soyle|emre} Para çekmecede. Hiç çıkmadı. Bir ay önce neredeyse çıkıyordu.
+{cekmece=hazir} “Tamam demiştin,” diyor. “Hâlâ tamam, değil mi?”
+{cekmece=calis} “Yazın kütüphanede iş buldum,” diyor. “Sen çalış demiştin.”
+{cekmece=say} “Otuzuna kadar saymıştık hani,” diyor. “Rüyamda bile saydım.”
+---
+Söyleyecek bir şeyin var. Söylesen kızabilir. Söylemesen haberi bile olmaz, kötüsü de bu.
+
+## SEÇENEK birine
+yazı: “Senin parayı birisi istedi. Sana sormam lazımdı.”
+“Kim baba?”
+“Mahalleden.”
+Uzun bir sessizlik. “Verdin mi?”
+{deniz.riza=sen|verme & emre.masa!=birak} “Verdim.” “Geri gelecek mi?” Bilmiyorsun. Onu da söylüyorsun. “Bir dahakine beni ara,” diyor. “Benim paramsa.”
+{deniz.riza=soyle|emre} “Vermedim.” “Niye söylüyorsun o zaman?” Düşünüyorsun. “Çünkü az kaldı,” diyorsun.
+{deniz.riza=sen|verme & emre.masa=birak} “Veriyordum, almadı.” Kızın bir süre susuyor. “İyi biriymiş,” diyor. İyi mi bilmiyorsun, ama bunu düzeltmiyorsun.
+
+## SEÇENEK hic
+yazı: Hiçbir şey demezsin. Yurdu sorarsın.
+Yarım saat yurdu anlatıyor. Pencere avluya bakıyormuş, balkon yokmuş.
+Kapatınca çekmeceyi açıp bakıyorsun. Sonra kapatıyorsun. Bu sır senin. Taşımak bu sefer ağır geldi.
+
+## SEÇENEK sen
+yazı: “Senin yerinde olsam, bana ne sorardın?”
+Kızın gülüyor. “Kime verdin, baba?” diyor hemen.
+“Niye verdiğimi sanıyorsun?”
+“Bu soruyu sormandan,” diyor. O da bardağın dibine bakıyor. Senden öğrenmiş.
+
+
+# SAHNE son
+ad: Aynı masa
+yer: kahve
+huyu: cay
+
+## METİN
+Üç ay sonra. Emre ile Deniz köşe masada. İki çay koyuyorsun.
+{deniz.riza=sen|verme & emre.masa!=birak} Emre'den on iki bin geri geldi. Kızının kaydına üç hafta var. On sekiz bin eksik.
+{deniz.riza=sen|verme & emre.masa=birak} Kızın güze yazılıyor. Para çekmecede, kızının kâğıdı üstünde.
+{deniz.riza=soyle & emre.bardak=kalk} Emre aylar sonra bugün ilk kez girdi. Bir şey demeden sandalyesini çektin. Taşlar durdu, sonra kendiliğinden başladı.
+{deniz.riza=soyle & emre.bardak!=kalk} Emre girince okey taşları artık durmuyor. Hangi gün bırakıldığını kimse bilmiyor, sen de.
+{deniz.riza=emre} Emre bu sabah da altıya beş kala geldi. Kızının kaydı için para çekmecede.
+---
+Masanın üstünde Emre'nin telefonu. Köşesi çizilmiş. Bir kere titriyor.
+Emre bakmadan ters çeviriyor. Sen ocağın başındasın, bir şey duymuş gibi yapmıyorsun. Duydun.
+
+## SEÇENEK cay
+yazı: İki çay daha koyarsın. Karışmazsın.
+Emre “Biz istemedik abi,” diyor.
+“Ben istedim,” diyorsun.
+Çay içen adamın eli dolu olur. Birinci kural hâlâ duruyor. Yanına bu akşam ikinci kuralı koydun.
+
+## SEÇENEK otur
+yazı: Bardağını alıp yanlarına oturursun.
+Yirmi beş yıldır müşteri masasına oturmadın.
+Emre şaşırıyor. Deniz yer açıyor. Kimse telefondan söz etmiyor. Ama artık masada üç kişi var, telefon iki kişiye titremiyor.
+
+## SEÇENEK sor
+yazı: “Emre, bugün nasıl?”
+Kahvede bu soruya herkes “Eh,” der.
+Emre bardağını çeviriyor. “Kırk bir gün,” diyor. “Bugün de olursa kırk iki.”
+Bezi omzuna atıyorsun. Bu soruyu sormayı bir ömür boyunca hiç denememiştin. Ne kadar kısaymış.
+
+## SEÇENEK veresiye
+yazı: Veresiye defterini açarsın. Emre'nin çaylarını silersin.
+koşul: pazartesi=deftere
+açıldı: O sabah çayını deftere yazdığın için açıldı
+“Dur abi,” diyor Emre. Cebinden para çıkarıyor. “Silme. Ödeyeceğim.”
+Sayıyor. Kuruşu kuruşuna. Deftere “Ödendi” yazdırıyor sana.
+O satırı yazarken elin yavaşlıyor. Yirmi beş yıllık defterde en uzun yazdığın kelime bu.
+
+
+// Buradaki koşullar yalnız Rıza abinin kendi seçimleridir.
+# SON
+başlık: Rıza abinin hikâyesi bitti
+liste başlığı: Duyup da taşımadıkların
+liste {cay=karisma}: Deniz'in o akşamki yüzü.
+liste {mac=gec}: Kepengin altındaki mavi ışık.
+liste {mac=supur}: Senin masanda doldurulan elli iki kupon.
+liste {yabanci=kimsin & pazartesi!=sorar}: Yirmi, cumaya.
+liste {yabanci=cay & pazartesi!=sorar}: O adamın da çocuğu olduğu.
+liste {cuma=bak}: Camdan gördüğün cuma.
+liste {verdin=unuttum|biraktim|alacaktim}: Deniz'in, sen sorunca yere bakması.
+liste {kiz=yolda}: Kızına, kâğıdın nerede olduğu.
+liste {pazar=hic}: Kızına, birinin o parayı istediği.
+liste boşsa: Yok. Duyduğunu söyledin, söyleyemediğini sordun.
+soru başlığı: Aklında kalsın
+soru: Deniz'e sorman mı ayıptı, sormadan vermen mi daha ayıp olurdu?

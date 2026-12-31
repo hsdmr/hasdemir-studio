@@ -60,6 +60,8 @@ huyu: acik
 {telefon=sor} On gün geçiyor. “Haftaya” dediği hafta da geçti.
 {telefon=sus|gec} On gün geçiyor. Emre iki kere aradı, ikisinde de havadan konuştunuz.
 {telefon=kira} On gün geçiyor. “Hangi kira?” sorusu aklından çıkmıyor.
+{riza.cay=otur} Kahvede Rıza abi karşına oturup “Bir şey mi var evladım?” demişti. “Yok abi,” demiştin. Vardı.
+{nermin.defter=ampul} Bir de Nermin Hanım kapına geldi, merdivenin ampulüne baktırdı. Ampul yanıyordu.
 Akşam asansörde Filiz ablaya rastlıyorsun. Üst katında oturur. Laf olsun diye soruyorsun. “Dükkânın kirası düzeldi mi bari?”
 “Ne kirası?” diyor. “Dükkân babamdan kaldı. Biz oraya hiç kira ödemedik ki.”
 Asansör üst kata gelmiş. İkiniz de inmiyorsunuz.
@@ -432,6 +434,7 @@ yer: deniz
 huyu: anla
 
 ## METİN
+{nermin.emlakci=goster} Botlarını bugün paspasın öbür ucunda buldun. Biri ayağıyla itmiş.
 Bir akşam Filiz abla geliyor. Elinde tabak yok, bahanesiz gelmiş.
 {riza=soyle & emre.bardak=kalk} “Rıza'ya söylemişsin,” diyor. “Emre kahveye giremez oldu.”
 {riza=soyle & emre.bardak!=kalk} “Rıza'ya söylemişsin,” diyor. “Emre yine de gidiyor kahveye. Oturuyor öyle.”
@@ -493,7 +496,9 @@ yer: ust
 huyu: beraber
 
 ## METİN
+{nermin.dert=deniz} Dün Nermin Hanım kapına çıktı, Emre'nin olmayan kombisini anlattı. O da saklamış. Bu apartmanda herkesin bir kombisi var.
 Pazar günü Filiz abla ikinizi yemeğe çağırıyor. Televizyon kapalı. Bu evde ilk kez.
+{filiz.simit=kizgin} Ona bir hafta kızgın kalacaktın. Daha beş gün oldu, tabağına ikinci dolmayı koyuyor.
 {emre.imza=iste|ikisini} Tabaklar kalkınca Emre dörde katlanmış bir banka kâğıdı açıyor.
 {emre.imza=dusur} Filiz abla Emre'nin montunu asarken cebinden dörde katlanmış bir kâğıt düşüyor. Banka kâğıdı.
 {emre.imza=kira} “Kiran duruyormuş,” diyor Emre. “Nermin Hanım'dan duydum. Bunu bile bile soruyorum, kızabilirsin.” Bir banka kâğıdı açıyor.
@@ -549,11 +554,14 @@ huyu: inan
 
 ## METİN
 Üç ay sonra. Emre'yle kahvedesiniz. Maaşın yine tam yatıyor.
+{nermin.pazar=almadim} Nermin Hanım kirayı artık ağzıyla istiyor. Sen de ağzınla cevap veriyorsun.
+{nermin.son=defter} Kareli defteri sen yazıyorsun. Bu ayın altında “hava açık” yazıyor.
 {riza=soyle & emre.bardak=kalk} Emre buraya aylar sonra ilk kez girdi. Rıza abi hiçbir şey demeden sandalyesini çekti.
 {riza=soyle & emre.bardak!=kalk} Emre girince okey taşları artık durmuyor.
 {riza=sen|verme & emre.masa!=birak} Rıza abinin parasından on iki bin geri gelmiş. Kızının kaydına üç hafta var.
 {riza=sen|verme & emre.masa=birak} Rıza abinin kızı güze okula yazılıyor. Parası çekmecede duruyor.
 {riza=emre} Sabahları sandalyeleri hâlâ Emre indiriyor.
+{riza=emre & riza.arka=anahtar} Kapıyı da o açıyor. Herkes ona anahtar yaptırır, Rıza abi anahtar verdi.
 {zarf=al} Sana her ay iki bin veriyor. Kaldı on dört.
 {zarf!=al} Sana her ay iki bin veriyor. Kaldı otuz dört.
 {imza=imzala|beraber} Banka taksiti üç aydır gününde yatıyor. Her ay bakıyorsun, yatmış mı diye.
@@ -569,6 +577,7 @@ yazı: “Kırk bir iyi sayı.”
 {emre.son=otuzuc} “Kırk bir, otuz üçten büyük,” diyorsun.
 {emre.son!=otuzuc} “İyi, değil mi?” diyor Emre. Gülüyor.
 Telefon ters duruyor. İkiniz de bir daha titreyecek mi diye bekliyorsunuz, ikiniz de beklemiyormuş gibi yapıyorsunuz.
+{riza.son=otur} Rıza abi bardağını alıp yanınıza oturuyor. Artık üç kişi beklemiyormuş gibi yapıyorsunuz.
 
 ## SEÇENEK kim
 yazı: “Kim o?”
