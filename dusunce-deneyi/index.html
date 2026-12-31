@@ -17,7 +17,7 @@ main{max-width:34rem;margin:0 auto;padding:16px 22px 40px}
 #resim .duvar{fill:var(--duvar);transition:fill .6s}
 #resim .cam{fill:var(--cam);transition:fill .6s}
 #resim .yanik .cam{fill:#ffe7a3}
-body[data-bakis="o"] #resim .yanik .cam{fill:#fffaf0}
+body[data-sayfa="acik"] #resim .yanik .cam{fill:#fffaf0}
 #resim text{fill:var(--soluk);font:11px system-ui,"Segoe UI",sans-serif}
 #resim .yanik text{fill:var(--yazi);font-weight:600}
 .kim{font:600 15px/1.4 system-ui,"Segoe UI",sans-serif;color:var(--soluk);margin:0 0 4px}
@@ -35,6 +35,9 @@ button small{display:block;font:14px/1.4 system-ui,"Segoe UI",sans-serif;color:v
 button.ileri{background:var(--vurgu);color:var(--zemin);border-color:var(--vurgu);font-weight:700;text-align:center}
 button:disabled{cursor:not-allowed;border-style:dashed;background:none;text-align:center;color:var(--soluk)}
 button.hikaye b{display:block;font-size:22px;line-height:1.25;margin-bottom:4px}
+button.kisi{border-left-width:5px}
+button.kisi>b:first-child{display:block;font-size:21px;line-height:1.25;margin-bottom:3px}
+button.kisi:disabled{text-align:left;border-style:solid;opacity:.6}
 button.sade{background:none;border:0;text-align:center;color:var(--soluk);text-decoration:underline;text-underline-offset:4px}
 .secilen{border-left:3px solid var(--vurgu);padding-left:13px;color:var(--soluk)}
 .yol{list-style:none;margin:0 0 22px;padding:0}
@@ -45,11 +48,11 @@ button.sade{background:none;border:0;text-align:center;color:var(--soluk);text-d
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
-<body data-bakis="sen">
+<body data-sayfa="koyu">
 <main>
 <div id="resim"></div>
 <div id="sahne" aria-live="polite"></div>
-<input id="dosya" type="file" accept=".txt,text/plain" hidden>
+<input id="dosya" type="file" accept=".txt,text/plain" multiple hidden>
 </main>
 <script src="okuyucu.js"></script>
 <script src="uygulama.js"></script>

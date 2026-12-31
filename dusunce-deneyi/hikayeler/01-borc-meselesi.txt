@@ -1,0 +1,98 @@
+// Borç Meselesi: ana dosya. Ortak bilgiler ve kişiler burada, herkesin kendi hikâyesi ayrı dosyada.
+// Yazım kuralları: NASIL_YAZILIR.md   Başında // olan satırlar nottur, okura görünmez.
+
+# HİKÂYE
+kimlik: borc-meselesi
+başlık: Borç Meselesi
+üst yazı: Birinci hikâye
+özet: Kırk bin lira, beş kişi, tek sokak. Aynı olay, herkesin kendi yerinden.
+tanıtım: Bir arkadaş öbüründen kırk bin lira borç alıyor. Sokakta herkesin bu parayla bir derdi var, kimse de öbürününkini tam bilmiyor.
+tanıtım: Birini seç, olayı onun yerinde baştan yaşa. Sonra bir başkası ol. Bir hikâyede söylediğin söz, öbüründe karşına çıkar.
+süre: Kişi başına yaklaşık on beş dakika
+resim: sokak.svg
+dosya: 01-borc-deniz.txt
+dosya: 01-borc-emre.txt
+
+// ORTAK GERÇEKLER (hepsinin hikâyesinde aynı kalır)
+// Kira ayda on bin. Kırk bin = dört kira. Deniz'in iki ay kira borcu var (yirmi bin = Emre'nin zarfı).
+// "defter" sahnesinde yeni ay gelmiştir: zarfı alan bir ay, almayan üç ay borçludur.
+// Emre borcu "dükkânın kirası" diye istedi, dükkân babadan kalma, kirası yok. Para o akşam bir maçın ikinci yarısına gitti.
+// Toplam borç yüz seksen bin, dokuz isim, en alttaki Deniz. Üçü dışarıdan, öbürleri tanıdık. Yüz bin kredi o üçünü kapatır.
+// Oto yıkamacı cumaya yirmi istiyor, olmazsa haftaya yirmi beş.
+// İki yıl önce bir kere daha oldu: Filiz abla annelerinin üç bileziğini sattı, kredi çekti.
+// Nermin Hanım geçen kış "kombi" için dört bin verdi. Emre'nin kombisi yok, sobalı. Borusunu Nermin Hanım'ın rahmetli eşi takmıştı.
+// Emre Rıza abiden otuz bin istedi. Rıza abide duran para kızının okul parası.
+// Eski telefon doksan ikinci dakikada duvara fırladı. Yenisini Filiz abla aldı, kilidini de o koydu, her akşam dokuzda arar.
+// Kebap gecesi üç yıl önce: dört yüz lira dokuz bin oldu. Künefe, yağmur, şarkı.
+
+
+# KİŞİ deniz
+ad: Deniz
+renk: #f0c25e
+koyu: #523a00
+zemin: #17212d
+yazı: #ebe8e0
+soluk: #a3adb8
+çizgi: #3c4a5a
+düğme: #212e3d
+vurgu: #f0c25e
+duvar: #263444
+cam: #111923
+
+// renk: kişinin kendi sayfasının zemini ve lacivert sayfadaki adı. koyu: renkli sayfalardaki adı.
+# KİŞİ emre
+ad: Emre
+renk: #f29b76
+koyu: #7a2607
+zemin: #f7d8c8
+soluk: #5a2b17
+çizgi: #b5603c
+düğme: #f8bda3
+duvar: #d27a54
+cam: #8f4526
+
+# KİŞİ filiz
+ad: Filiz abla
+metindeki adları: Filiz abla, Filiz
+renk: #c9adf2
+koyu: #4d2390
+soluk: #473166
+çizgi: #8f6fc0
+düğme: #dccaf8
+duvar: #a889d6
+cam: #664a91
+
+# KİŞİ riza
+ad: Rıza abi
+metindeki adları: Rıza abi, rıza abi, Rıza
+renk: #93d3a0
+koyu: #0c4a21
+soluk: #23482c
+çizgi: #569a65
+düğme: #b7e3c0
+duvar: #70b47e
+cam: #38704a
+
+# KİŞİ nermin
+ad: Nermin Hanım
+renk: #8ccaf0
+koyu: #0a3f69
+soluk: #1f4660
+çizgi: #4f92bb
+düğme: #b3dcf6
+duvar: #68aad3
+cam: #336b8e
+
+
+// Daha yazılmamış hikâyeler. "kapalı" satırı kartı seçilmez yapar.
+# OYNA filiz
+özet: Kardeşini koruyorsun. Onu başkalarından mı, başkalarını ondan mı?
+kapalı: Hikâyesi yazılıyor
+
+# OYNA nermin
+özet: Alt kattaki ev sahibi. Kira iki aydır gelmiyor, sormak ayıp mı?
+kapalı: Hikâyesi yazılıyor
+
+# OYNA riza
+özet: Kahveci. Kapına biri geliyor, çekmecedeki para kızının.
+kapalı: Hikâyesi yazılıyor
