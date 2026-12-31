@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Düşünce Deneyi</title>
+<style>
+/* Buradaki renkler yalnız hikâye listesi içindir; hikâyenin renkleri kendi dosyasından gelir. */
+:root{--zemin:#17212d;--yazi:#ebe8e0;--soluk:#a3adb8;--cizgi:#3c4a5a;--dugme:#212e3d;--vurgu:#f0c25e;--duvar:#263444;--cam:#111923}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--zemin);color:var(--yazi);font:19px/1.55 "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;transition:background-color .6s,color .6s}
+main{max-width:34rem;margin:0 auto;padding:16px 22px 40px}
+.ad{font-weight:700}
+#resim svg{display:block;width:100%;height:auto;max-height:22vh;margin:0 auto 10px}
+#resim .duvar{fill:var(--duvar);transition:fill .6s}
+#resim .cam{fill:var(--cam);transition:fill .6s}
+#resim .yanik .cam{fill:#ffe7a3}
+body[data-bakis="o"] #resim .yanik .cam{fill:#fffaf0}
+#resim text{fill:var(--soluk);font:11px system-ui,"Segoe UI",sans-serif}
+#resim .yanik text{fill:var(--yazi);font-weight:600}
+.kim{font:600 15px/1.4 system-ui,"Segoe UI",sans-serif;color:var(--soluk);margin:0 0 4px}
+h1,h2{font-weight:700;line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h1{font-size:38px}h2{font-size:29px}h3{font-size:21px;margin:26px 0 8px}
+p{margin:0 0 14px}
+mark{background:none;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.bosluk{display:inline-block;width:9em;max-width:60%;height:1em;border-bottom:2px dashed var(--soluk);vertical-align:baseline}
+.secenekler{display:grid;gap:10px;margin-top:22px}
+button{font:18px/1.35 "Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;color:var(--yazi);background:var(--dugme);border:1px solid var(--cizgi);border-radius:8px;padding:13px 16px;min-height:52px;text-align:left;width:100%;cursor:pointer;touch-action:manipulation}
+@media (hover:hover){button:hover:not(:disabled){border-color:var(--vurgu)}}
+button:focus-visible{outline:3px solid var(--vurgu);outline-offset:2px}
+button.yeni{border:2px solid var(--vurgu)}
+button small{display:block;font:14px/1.4 system-ui,"Segoe UI",sans-serif;color:var(--soluk);margin-top:3px}
+button.ileri{background:var(--vurgu);color:var(--zemin);border-color:var(--vurgu);font-weight:700;text-align:center}
+button:disabled{cursor:not-allowed;border-style:dashed;background:none;text-align:center;color:var(--soluk)}
+button.hikaye b{display:block;font-size:22px;line-height:1.25;margin-bottom:4px}
+button.sade{background:none;border:0;text-align:center;color:var(--soluk);text-decoration:underline;text-underline-offset:4px}
+.secilen{border-left:3px solid var(--vurgu);padding-left:13px;color:var(--soluk)}
+.yol{list-style:none;margin:0 0 22px;padding:0}
+.yol li{padding:11px 0;border-top:1px solid var(--cizgi)}
+.yol li>b:not(.ad){display:block}.yol li>span{color:var(--soluk);font-size:17px}
+.dip{font:15px/1.5 system-ui,"Segoe UI",sans-serif;color:var(--soluk);margin-top:22px}
+@media (prefers-reduced-motion:no-preference){#sahne>*{animation:gel .5s both}@keyframes gel{from{opacity:0;transform:translateY(8px)}}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-bakis="sen">
+<main>
+<div id="resim"></div>
+<div id="sahne" aria-live="polite"></div>
+<input id="dosya" type="file" accept=".txt,text/plain" hidden>
+</main>
+<script src="okuyucu.js"></script>
+<script src="uygulama.js"></script>
+</body>
+</html>
