@@ -31,8 +31,8 @@ function tonlar(k){
   return v;
 }
 
-/* "zarf=al|geri & simit!=kiz veya deniz.telefon=sor" -> gruplar: bir grubun hepsi birden doğruysa koşul tutar.
-   Noktalı ad (deniz.telefon) başka birinin hikâyesindeki seçimdir. */
+/* "zarf=al|geri & simit!=kiz veya selim.telefon=sor" -> gruplar: bir grubun hepsi birden doğruysa koşul tutar.
+   Noktalı ad (selim.telefon) başka birinin hikâyesindeki seçimdir. */
 function kosulOku(t){
   return t.split(/\sveya\s/iu).map(g=>g.split("&").map(p=>{
     const m=p.trim().match(/^([^=!|]+?)\s*(!?=)\s*([^=!]+)$/);
@@ -234,8 +234,8 @@ function coz(h,kod){
   for(let i=0;i<l.length;i+=3){
     let kim=""; try{kim=decodeURIComponent(l[i])}catch(e){}
     const o=Object.hasOwn(h.oyunlar,kim)?h.oyunlar[kim]:null, s={};
-    if(!o||o.kapali||setler[kim]) return "bozuk";
-    if(l[i+1]!==damga(o)) return "eski";
+    if(setler[kim]||!/^[0-9a-z]{5}$/.test(l[i+1])) return "bozuk";
+    if(!o||o.kapali||l[i+1]!==damga(o)) return "eski";   // kişi kalkmış, kapanmış ya da sahneleri değişmiş
     const p=l[i+2].match(/^(?:[0-9a-z]{3})+$/)?l[i+2].match(/.{3}/g):[];
     let once=-1;
     for(const x of p){

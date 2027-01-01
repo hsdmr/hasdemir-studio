@@ -1,0 +1,581 @@
+// Borç Meselesi: Selim'in hikâyesi. "sen" = Selim. Ortak bilgiler ve on turun sırası 01-borc-meselesi.txt içinde.
+// Gidişatı değiştiren üç büyük seçim: zarf (5), riza (7), imza (9). Beş ayrı son var.
+
+# OYNA selim
+özet: Arkadaşın sana kırk bin lira borçlu, senin de kiran birikti.
+tanıtım: Emre senin yirmi yıllık arkadaşın. Bir zamanlar en zor gününde sana o yardım etti. Şimdi yardım isteyen o.
+tanıtım: On sahne, on seçim. Seçimlerin hikâyenin gidişini ve sonunu değiştirir.
+süre: Yaklaşık yedi dakika
+sahne sayısı: 10
+yer: selim
+
+
+# SAHNE telefon
+ad: Yeni telefon
+yer: kahve
+huyu: sus
+
+## METİN
+On iki yıl önce işsiz kalmıştın, evden çıkmak istemiyordun. Arkadaşın Emre her akşam kırmızı motoruyla gelir, sen kapıyı açana kadar zile basardı. “Evde oturma, kafayı yersin,” der, seni sahile indirirdi.
+Bir akşam yürüyerek geldi. “Motordan sıkıldım, sattım,” dedi. O akşam sahile yürüyerek indiniz.
+Yeni bir iş bulman dört ay sürdü. O dört ay boyunca kiranı Emre ödedi. Sonra parayı geri vermek istedin, almadı. “Bizde hesap olmaz,” dedi.
+---
+Üç ay önce bu kez Emre senin kapına geldi. Emre çilingir, küçük bir dükkânı var. “Anahtar makinesi bozuldu, çalışamıyorum,” dedi. “Yenisi kırk bin lira. Bana borç verir misin?”
+Birikmiş paran o kadardı. Ertesi gün hepsini ona verdin.
+Bir ay sonra işyerin maaşları yarım yatırmaya başladı. İki aydır kiranı ödeyemiyorsun. Emre'nin bundan haberi yok.
+---
+Bu akşam kahvede karşılıklı oturuyorsunuz. Emre cebinden yeni bir telefon çıkarıp sana gösteriyor. “Nasıl, güzel mi?”
+Üç aydır kırk bin liradan hiç söz etmedi.
+
+## SEÇENEK iste
+yazı: “Güzelmiş. Emre, o kırk bin bana lazım oldu.”
+Emre'nin yüzü kızarıyor. “Haklısın, benim söylemem gerekirdi,” diyor. “Pazar günü yarısını getiririm.”
+Sonra telefonu cebine koyuyor. “Bunu ablam aldı, yanlış anlama. Eskisi kırılmıştı.”
+
+## SEÇENEK kira
+yazı: “Emre, ben iki aydır kiramı ödeyemiyorum.”
+Emre'nin gülümsemesi kayboluyor. “Niye bana söylemedin?”
+“Senin de işin bozuktu,” diyorsun.
+“Pazar günü sana para getireceğim,” diyor. O akşam seninle evinin kapısına kadar yürüyor.
+
+## SEÇENEK sus
+yazı: “Güle güle kullan.” Paradan söz etmezsin.
+Emre seviniyor. İki çay daha söylüyor, hesabı da o ödüyor.
+Eve yürürken on iki yıl öncesini düşünüyorsun. O zaman sen de ondan para istememiştin. Zorda olduğunu Emre kendisi anlamıştı. Şimdi de anlasın istiyorsun.
+
+
+# SAHNE makine
+ad: Anahtar makinesi
+yer: dukkan
+huyu: ort
+
+## METİN
+Birkaç gün sonra evine yedek anahtar yaptırmak için Emre'nin dükkânına gidiyorsun. Emre yok, bir müşterinin kapısını açmaya gitmiş. Dükkâna ablası Filiz bakıyor. Filiz abla senin üst katında oturur, seni de kardeşi gibi sever.
+“Ver, ben yaparım,” diyor. Anahtarını makineye takıp düğmeye basıyor. Makine çalışıyor.
+---
+Makinenin üstünde eski bir futbolcu çıkartması var. Onu yıllar önce Emre'yle beraber yapıştırmıştınız. Yani bu, eski makine.
+“Bu makine bozulmamış mıydı?” diye soruyorsun.
+“Hiç bozulmadı ki,” diyor Filiz abla. “Babamızdan kaldı, hâlâ sapasağlam.”
+Oysa Emre senden kırk bin lirayı bu makine bozuldu diye almıştı.
+
+## SEÇENEK acik
+yazı: “Emre benden yeni makine için kırk bin lira aldı.”
+Filiz abla makineyi durduruyor. “İki yıl önce benden de para istemişti,” diyor. “Bankadan kredi çekip verdim. Meğer bahis oynuyormuş. Bir daha oynamayacağına söz vermişti.”
+Yeni anahtarı avucuna koyuyor. “Ona bir daha para verme Selim. Ne derse desin.”
+
+## SEÇENEK ort
+yazı: “Ben yanlış hatırladım herhalde.”
+Filiz abla yüzüne dikkatle bakıyor ama bir şey sormuyor. Yeni anahtarı verirken senden para almıyor.
+Emre'nin yalan söylediğini anladın. Bunu ablasına söylemek istemedin. Önce Emre'nin kendisinden duymak istiyorsun.
+
+## SEÇENEK sor
+yazı: “Abla, Emre iyi mi?”
+“Değil,” diyor Filiz abla. “Geceleri geç saatlere kadar dükkânda kalıyor. Sorunca müşterim var diyor. Gece yarısı kim anahtar yaptırır Selim?”
+Yeni anahtarı verirken kolunu tutuyor. “Sen bir konuşsan onunla. Beni dinlemiyor.”
+
+
+# SAHNE kepenk
+ad: Yarım kepenk
+yer: dukkan
+huyu: ara
+
+## METİN
+{emre.soru=evet} Cumartesi sabahı merdivende Filiz ablayla karşılaşıyorsun. “Emre'yle konuştum,” diyor. “Sana söylemesi gereken bir şey var. Onu kendisinden duy.”
+{emre.soru=kizma} Cumartesi sabahı merdivende Filiz ablayla karşılaşıyorsun. “Emre'ye bir şey soracak oldum, bana kızdı,” diyor. Onu merak ettiği belli.
+{emre.soru=evet|kizma} O gece eve dönerken Emre'nin dükkânının önünden geçiyorsun. Saat on ikiye geliyor. Kepenk yarıya kadar inik, içeride ışık yanıyor.
+{emre.soru=hayir} Cumartesi gecesi eve dönerken Emre'nin dükkânının önünden geçiyorsun. Saat on ikiye geliyor. Kepenk yarıya kadar inik, içeride ışık yanıyor.
+Eğilip bakıyorsun. Emre bilgisayarın başında oturuyor. Ekranda bir maç var, maçın yanında bahis oranları yazıyor. Emre'nin elinde kalın bir zarf var.
+“Bir gol,” diyor kendi kendine. “Ne olur, bir gol.”
+---
+{makine=acik} Filiz ablanın korktuğu olmuş. Emre yine bahis oynuyor. Senin kırk bin liran da makineye değil, bahse gitmiş.
+{makine!=acik} Kırk bin liranın makineye gitmediğini biliyordun. Şimdi nereye gittiğini de anlıyorsun. Emre bahis oynuyor.
+
+## SEÇENEK vur
+yazı: Kepenge vurursun.
+Emre yerinden sıçrıyor. Seni görünce bilgisayarı kapatıyor, içeri alıyor. Dükkândaki tek tabureyi sana verip kendisi ayakta kalıyor.
+“Makine bozulmadı,” diyor. “Senin kırk bin lirayı bahiste kaybettim. Geri kazanırım sandım.”
+Elindeki zarfı çekmeceye koyup kilitliyor. “Bu parayı oynamayacağım,” diyor. “Yarın sana getireceğim.”
+
+## SEÇENEK ara
+yazı: Onu telefonla ararsın.
+İçeride Emre'nin telefonu çalıyor. Ekranda senin adını görüyor, telefonu ters çeviriyor. Sonra yine maça bakıyor.
+Bir süre daha bekliyorsun. Geri aramayınca eve gidiyorsun.
+
+## SEÇENEK git
+yazı: Eve dönersin. Emre bu hâlde görülmek istemez.
+Yolda on iki yıl öncesi aklına geliyor. O zaman sen de görülmek istemiyordun. Perdeleri kapatır, zil çalınca ses çıkarmazdın.
+Emre yine de gitmez, sen açana kadar beklerdi.
+
+
+# SAHNE motor
+ad: Kırmızı motor
+yer: nermin
+
+## METİN
+{emre.gece=ara} O gece geç saatte Emre sana telefon etti, bir saat konuştunuz. Maçtan hiç söz etmedi.
+Pazar sabahı ev sahibin Nermin Hanım elinde bir tabak börekle kapını çalıyor. Alt katında oturur, seni yıllardır tanır.
+“Oğlum banka hesabına bakmış,” diyor. “İki aydır kira yatmamış. Bir sıkıntın mı var Selim?”
+Sen cevap veremeden devam ediyor. “On iki yıl önce de böyle zorda kalmıştın. O zaman kiranı dört ay Emre getirmişti. Bunun için motorunu bile sattı çocuk.”
+---
+“Motorunu benim kiram için mi sattı?” diyorsun.
+“Sen bilmiyor muydun?” Nermin Hanım elini ağzına götürüyor. “Sana söylemeyeyim diye bana söz verdirmişti.”
+Emre sana motordan sıkıldığını söylemişti. On iki yıldır öyle sanıyordun.
+{emre.telefon=ozle} Geçen gün kahvenin önünden kırmızı bir motor geçmişti. Emre arkasından bakıp, “Özlüyorum,” demişti. Nedenini şimdi anlıyorsun.
+Bugün kiran on bin lira. Emre'ye verdiğin kırk bin lira da tam dört aylık kira ediyor.
+Nermin Hanım hâlâ kapıda, kirayı ne zaman ödeyeceğini söylemeni bekliyor.
+
+## SEÇENEK dogru
+yazı: “Maaşım yarım yatıyor. Kirayı şu an ödeyemiyorum.”
+“Keşke baştan söyleseydin,” diyor Nermin Hanım. “Oğluma ay sonuna kadar beklemesini söylerim. Daha fazla bekleyemeyiz, biz de o parayla geçiniyoruz.”
+Böreği eline veriyor. “Soğumadan ye.”
+
+## SEÇENEK soz
+yazı: “Bu hafta ödeyeceğim, söz.”
+Nermin Hanım rahatlıyor. “Sen söz verdiysen tamam,” diyor, oğluna haber vermek için aşağı iniyor.
+Kapıyı kapatıyorsun. Bankada üç bin liran var. Yirmi bini nereden bulacağını bilmiyorsun.
+
+## SEÇENEK emre
+yazı: “Param vardı ama Emre'ye borç verdim.”
+“İyi yapmışsın,” diyor Nermin Hanım. “O da sana yardım etmişti. Hayırdır, ne için istedi?”
+“Makinesi bozulmuş,” diyorsun. Bahsi söyleyemiyorsun. Artık Emre'nin yalanını sen de söylüyorsun.
+
+
+// BİRİNCİ BÜYÜK SEÇİM: 6. sahne buna göre değişir.
+# SAHNE zarf
+ad: Zarf
+yer: selim
+huyu: geri
+
+## METİN
+Aynı gün öğleden sonra Emre geliyor. Dün gece elinde gördüğün zarfı mutfak masasına koyuyor. “İçinde yirmi bin lira var,” diyor. “Borcumun yarısı.”
+{emre.gece=mac} Gözleri kıpkırmızı, gece hiç uyumamış.
+{telefon=iste} “Pazar günü getiririm demiştim, getirdim.”
+{telefon=kira} “Kiranı bununla öde.”
+{telefon=sus} “Sen istemedin ama ben unutmadım.”
+{kepenk=vur} Dün gece o parayı oynamamış. Sözünü tutmuş.
+{kepenk!=vur} Sonra başını önüne eğiyor. “Sana yalan söyledim,” diyor. “Makine bozulmadı. Senin paranı bahiste kaybettim.”
+---
+Emre'nin söyleyeceği bir şey daha var. Oto yıkamacısı bir adamdan da yirmi bin lira borç almış. “Cuma gününe kadar ödemezsem gelip anahtar makinesini alacak,” diyor. “Makine olmadan çalışamam. Başka param da yok, hepsi bu zarfta.”
+Senin iki aylık kira borcun da yirmi bin lira. Zarftaki para ikisinden yalnızca birine yeter.
+“Sen ne dersen onu yapacağım,” diyor Emre.
+{emre.kupon=cebe} Bir eli ceketinin cebinde, orada bir kâğıt tutuyor. “O ne?” diye soruyorsun. “Eski bir şey,” diyor. “Sonra gösteririm.”
+
+## SEÇENEK al
+yazı: “Bu parayı almam lazım. Kiramı ödeyemiyorum.”
+{telefon=kira} “Biliyorum,” diyor Emre. “Zaten onun için getirdim.”
+{telefon!=kira} “Kiranı mı ödeyemiyorsun?” Emre şaşırıyor. “Niye söylemedin? Al tabii, senin paran.”
+Ertesi gün iki aylık kiranı ödüyorsun. Nermin Hanım seviniyor. Senin aklın ise cuma gününde.
+
+## SEÇENEK geri
+yazı: “Önce makineyi kurtar. Benim param bekler.”
+Emre sana sımsıkı sarılıyor. “Cuma günü götürüp vereceğim,” diyor. “Söz.”
+Zarfı ceketinin iç cebine koyup gidiyor. Senin kiran yine ödenmedi.
+{telefon!=kira} Bunu Emre'ye söylemedin.
+
+## SEÇENEK birlikte
+yazı: “Zarf bende kalsın. Cuma günü adama beraber götürelim.”
+“Bana güvenmiyorsun,” diyor Emre.
+“Sana güveniyorum,” diyorsun. “Bahse güvenmiyorum.”
+Emre bir süre düşünüyor, sonra zarfı sana doğru itiyor. “Haklısın. Bende durmasın.”
+
+
+// 6. TUR: zarf kimde kaldıysa ona göre üç ayrı sahne.
+# SAHNE bosyer
+ad: Boş yer
+koşul: zarf=al
+yer: dukkan
+huyu: ozur
+
+## METİN
+Cuma akşamı Emre'nin dükkânına uğruyorsun. Anahtar makinesinin yeri boş. Emre yıkamacıya parasını verememiş, adam da gelip makineyi götürmüş.
+Emre makine gitmeden önce üstündeki futbolcu çıkartmasını sökmüş, duvara yapıştırmış.
+Şimdi anahtarı elinde eğeyle yapıyor. Makinenin bir dakikada yaptığı iş yarım saatini alıyor. “Hoş geldin,” diyor. “Çay var, koy kendine.”
+{emre.bos=sitem} Sonra boş yere bakıyor. “O makine babamdan kalmıştı,” diyor.
+{emre.bos!=sitem} Zarfı aldığın için sana bir şey söylemiyor.
+
+## SEÇENEK ozur
+yazı: “Zarfı almasaydım makine burada olacaktı.”
+“Makineyi ben kaybettim, sen değil,” diyor Emre. “Kiranı ödedin mi?”
+“Ödedim.”
+“İyi,” diyor. “En azından senin işin görüldü.” Yüzüne bakmadan çalışmaya devam ediyor.
+
+## SEÇENEK yardim
+yazı: “Bir eğe de bana ver. Beraber yapalım.”
+Yaptığın ilk anahtar kapıyı açmıyor. Emre gülüyor. Onu aylardır böyle gülerken görmemiştin.
+Gece yarısına kadar dört anahtar yapıyorsunuz. Kazandığınız para iki kâse çorbaya yetiyor. Hesabı Emre ödüyor.
+
+## SEÇENEK oynuyor
+yazı: “Bahsi bıraktın mı?”
+Emre'nin eli duruyor. “Bu hafta oynamadım,” diyor.
+“Geçen hafta?” diye soruyorsun.
+“Oynadım.” Bunu söylerken yüzüne bakamıyor ama bu kez yalan da söylemiyor.
+
+
+# SAHNE merdiven
+ad: Boş zarf
+koşul: zarf=geri
+yer: selim
+huyu: otur
+
+## METİN
+Cuma gecesi eve dönünce Emre'yi merdivende buluyorsun. Basamağa oturmuş. Zarf elinde, içi boş.
+“Adama götürüyordum,” diyor. “Yolda aklıma geldi. Bu yirmi bini kırk bin yaparsam hem onun borcunu öderim hem seninkini, dedim. Bahse yatırdım. Hepsi gitti.”
+Yıkamacı makineyi hemen almamış, iki hafta süre vermiş. Ama artık yirmi değil, otuz bin lira istiyor.
+
+## SEÇENEK kiz
+yazı: “Ben sana kiramı verdim Emre!”
+Sesin bütün apartmanda yankılanıyor.
+{telefon=kira} “Biliyordum,” diyor Emre. “Kiranı ödeyemediğini biliyordum, yine de oynadım.” Başını ellerinin arasına alıyor.
+{telefon!=kira} “Ne kirası?” diyor Emre. İki aydır kiranı ödeyemediğini ona ilk kez söylüyorsun. Başını ellerinin arasına alıyor.
+
+## SEÇENEK otur
+yazı: Bir şey söylemeden yanına oturursun.
+Bir süre ikiniz de konuşmuyorsunuz. Merdivenin ışığı sönüyor. Kalkıp yakıyorsun, yine yanına oturuyorsun.
+“Bana kızmayacak mısın?” diyor Emre.
+“Kızgınım,” diyorsun. “Ama seni burada tek başına bırakmam.”
+
+## SEÇENEK abla
+yazı: Üst kattan Filiz ablayı çağırırsın.
+Filiz abla terlikleriyle iniyor. Boş zarfı görünce ne olduğunu anlıyor. Bağırmıyor, kardeşinin yanına oturuyor.
+“Telefonunu ver,” diyor. “Bu gece bende kalsın.” Emre telefonu veriyor. Sonra sana bakıyor. Ablasını çağırdığın için kırılmış.
+
+
+# SAHNE yikamaci
+ad: Borç defteri
+koşul: zarf=birlikte
+yer: dukkan
+huyu: soylemem
+
+## METİN
+Cuma günü Emre'yi dükkândan alıyorsun, oto yıkamacısına beraber gidiyorsunuz. Zarfı adama sen veriyorsun. Adam parayı iki kere sayıyor. Sonra bir defter açıp Emre'nin adının üstünü çiziyor. Defterde daha bir sürü ad var.
+Adam sana dönüyor. “Emre'ye yine para lazım olursa veririm,” diyor. “Ödemezse bu sefer seni ararım. Senin adın neydi?”
+Emre yanında, başını önüne eğmiş duruyor.
+
+## SEÇENEK soylemem
+yazı: “Adımı bilmene gerek yok.”
+Adam gülerek defteri kapatıyor. “Siz bilirsiniz. Yerim belli.”
+Sokağa çıkınca Emre derin bir nefes alıyor. “Buraya hep tek başıma geliyordum,” diyor. “İyi ki yanımdaydın.”
+
+## SEÇENEK kagit
+yazı: “Sen önce borcun bittiğini yaz, altını da imzala.”
+Adam yüzüne ters ters bakıyor ama yazıp imzalıyor. Kâğıdı Emre'ye veriyorsun.
+Emre dönüş yolunda kâğıdı üç kere açıp okuyor. Son okuyuşunda gülümsüyor.
+
+## SEÇENEK emre
+yazı: Cevap vermezsin. Emre'nin konuşmasını beklersin.
+Kısa bir sessizlik oluyor. Sonra Emre başını kaldırıyor. “Onun adını yazma,” diyor adama. “Ben de bir daha gelmeyeceğim.”
+Sokağa çıkınca sana dönüyor. “Bunu söyleyebileceğimi bilmiyordum,” diyor.
+
+
+// İKİNCİ BÜYÜK SEÇİM: 8. sahne ve son buna göre değişir.
+# SAHNE riza
+ad: Rıza abinin sorusu
+yer: kahve
+huyu: sus
+
+## METİN
+Aradan iki hafta geçiyor.
+{zarf!=al} Bu arada babandan kalan altın saati satıp kiranı ödedin. Emre'ye bundan söz etmedin.
+Bir akşam kahveci Rıza abi çayını getirip karşına oturuyor. “Emre benden otuz bin lira istedi,” diyor. “Makine alacakmış. Bende kızımın okul parası var, üç yıldır biriktiriyorum. Verirsem geri öder mi? Onu en iyi sen tanırsın.”
+---
+{zarf=al} Emre'nin makineye gerçekten ihtiyacı var. Ama eline otuz bin lira geçerse makine mi alır, bahis mi oynar, bilmiyorsun.
+{zarf=geri} Oysa makine dükkânda duruyor. Emre bu parayı yıkamacıya olan borcu için istiyor. Ama geçen sefer o borcun parasını bahse yatırmıştı.
+{zarf=birlikte} Oysa makine dükkânda duruyor, yıkamacının borcu da ödendi. Demek ki Emre'nin sana söylemediği başka borçları var.
+Rıza abi cevabını bekliyor. Arka masada iki komşu oturuyor.
+
+## SEÇENEK soyle
+yazı: “Verme abi. Emre bahis oynuyor.”
+Rıza abi bir süre susuyor. “Söylediğin iyi oldu,” diyor. “Kızın parasını riske atamam.”
+O sırada arka masadaki konuşma kesiliyor. Komşular da seni duydu. Ertesi gün bütün sokak Emre'nin bahis oynadığını biliyor.
+
+## SEÇENEK sus
+yazı: “Sen bilirsin abi.”
+“Kötü bir şey olsa söylerdin,” diyor Rıza abi. İçi rahatlıyor.
+Sen bir şey demiyorsun. Rıza abi o akşam otuz bin lirayı Emre'ye veriyor.
+
+## SEÇENEK emreye
+yazı: “Bana yarına kadar zaman ver abi.”
+O gece Emre'nin evine gidiyorsun. “Rıza abiye bahsi anlat,” diyorsun. “Sen anlatmazsan yarın ben anlatacağım.”
+“Beni tehdit mi ediyorsun?” diyor Emre.
+“O para kızının okul parası,” diyorsun. Emre kapıyı yüzüne kapatıyor.
+
+
+// 8. TUR: Rıza abiye ne dediysen ona göre üç ayrı sahne.
+# SAHNE kavga
+ad: Emre'nin sorusu
+koşul: riza=soyle
+yer: dukkan
+huyu: ozur
+
+## METİN
+İki gün sonra Emre seni dükkâna çağırıyor. İçeride hiç müşteri yok. “Kimse evinin anahtarını bana bırakmak istemiyor,” diyor. “Hepsi duymuş.”
+Sesi titriyor. “On iki yıl önce kiranı dört ay ben ödedim. Bunu bir kişiye bile söyledim mi? Sen benim bahis oynadığımı bir günde bütün sokağa duyurdun.”
+
+## SEÇENEK ozur
+yazı: “Arka masadakileri düşünmedim. Özür dilerim.”
+“Rıza abiyi uyarmana kızmıyorum,” diyor Emre. “Ama önce bana gelseydin. Ona kendim söylerdim.”
+Seni kapıya kadar geçiriyor. Hâlâ kırgın ama giderken “İyi geceler,” diyor.
+
+## SEÇENEK dik
+yazı: “O para bir çocuğun okul parasıydı. Yine söylerdim.”
+Emre uzun süre cevap vermiyor.
+“Haklısın,” diyor sonunda. “Ben de olsam söylerdim. Ama şu an seni görmek istemiyorum Selim.”
+
+## SEÇENEK motor
+yazı: “Motorunu benim kiram için satmışsın. Bunu bana niye söylemedin?”
+Emre'nin kızgınlığı bir anda geçiyor. “Nermin Hanım söyledi, değil mi?” diyor.
+“Söyleseydim parayı almazdın. Alsan da yanımda bir daha rahat edemezdin,” diyor. “Şimdi ben sana borçluyum, senin yanında rahat edemiyorum. Sen de öyle ol istemedim.”
+
+
+# SAHNE otuzbin
+ad: Otuz bin lira
+koşul: riza=sus
+yer: selim
+
+## METİN
+Bir hafta sonra Filiz abla kapını çalıyor. Emre onun arkasında duruyor, yüzüne bakamıyor.
+{emre.okul=oyna} “Rıza'dan aldığı otuz bin lirayı da bahiste kaybetmiş,” diyor Filiz abla. “Kızının okul parasını.”
+{emre.okul=harca} “Rıza'dan otuz bin lira almış, hepsini harcamış,” diyor Filiz abla. “Kızının okul parasını. Bu sefer oynamamış ama o parayı nasıl geri verecek, bilmiyorum.”
+{emre.okul=geri} “Rıza'dan otuz bin lira almış,” diyor Filiz abla. “Kızının okul parasını. Ertesi sabah geri götürmüş ama o gece az kalsın hepsini oynuyormuş.”
+Sonra sana dönüyor. “Rıza parayı vermeden önce sana sormuş. Sen Emre'nin bahis oynadığını biliyordun Selim. Niye söylemedin?”
+
+## SEÇENEK sir
+yazı: “Bu Emre'nin sırrıydı. Benim söylemem doğru olmazdı.”
+Filiz ablaya cevabı Emre veriyor. “Selim beni korumak istemiş,” diyor.
+Sonra sana bakıyor. “Ama keşke söyleseydin,” diyor. “Rıza abi o parayı bana vermezdi.”
+
+## SEÇENEK borc
+yazı: “Emre benim kiram için motorunu satmış. Ona karşı konuşamadım.”
+Emre başını kaldırıp sana bakıyor. Motoru öğrendiğini bilmiyordu.
+“Demek kendini Emre'ye borçlu hissettin,” diyor Filiz abla. “Peki Selim, o borcu Rıza'nın kızı mı ödesin?”
+
+## SEÇENEK gidelim
+yazı: “Rıza abiye gidip anlatalım. Ben de geleceğim.”
+{emre.okul=oyna} Üçünüz kahveye gidiyorsunuz. Emre parayı nasıl kaybettiğini anlatıyor. Sen de, “Ben bahsi biliyordum, sana söylemedim,” diyorsun.
+{emre.okul=harca} Üçünüz kahveye gidiyorsunuz. Emre parayı nereye harcadığını anlatıyor, bahis oynadığını da söylüyor. Sen de, “Ben bahsi biliyordum, sana söylemedim,” diyorsun.
+{emre.okul=geri} Üçünüz kahveye gidiyorsunuz. “Ben bahsi biliyordum, sana söylemedim,” diyorsun Rıza abiye.
+{emre.okul=oyna|harca} Rıza abi ikinizi de sonuna kadar dinliyor. “Kızıma ne diyeceğim ben?” diyor yalnızca.
+{emre.okul=geri} “Emre ertesi sabah gelip kendisi söyledi,” diyor Rıza abi. “Ben senden duymak isterdim.”
+
+
+# SAHNE esik
+ad: Kapıdaki Emre
+koşul: riza=emreye
+yer: selim
+
+## METİN
+Ertesi akşam zil çalıyor. Kapıda Emre var. “Rıza abiye gittim,” diyor. “Bahis oynadığımı kendim anlattım.”
+“Ne dedi?” diye soruyorsun.
+“Para vermedi ama çay verdi. Bir saat konuştuk.” Emre içeri girmiyor. “Doğrusunu yaptırdın bana,” diyor. “Ama dün gece beni köşeye sıkıştırdın. Sana hâlâ kızgınım.”
+
+## SEÇENEK motor
+yazı: “Motorunu niye sattığını öğrendim.”
+Emre bir süre konuşmuyor. “Nermin Hanım söyledi, değil mi?”
+“Keşke sen söyleseydin,” diyorsun.
+“Söyleseydim parayı almazdın,” diyor. Sonra ayakkabılarını çıkarıp içeri giriyor.
+
+## SEÇENEK kiz
+yazı: “Kızmakta haklısın. Ama yine aynısını yapardım.”
+“Biliyorum,” diyor Emre. “Yarın geçer herhâlde. Bu akşam biraz kızgın kalayım, olur mu?”
+“Olur,” diyorsun. Ertesi akşam seni kahveye o çağırıyor.
+
+## SEÇENEK cay
+yazı: “Bir çay da bende iç.”
+Emre ikinci bardakta telefonunu sana uzatıyor. “Şu bahis uygulamasını sen sil,” diyor. “Ben kaç kere denedim, silemedim.”
+Siliyorsun. İstese bir dakikada yeniden yükler, ikiniz de biliyorsunuz. Yine de silmeni istedi.
+
+
+// ÜÇÜNCÜ BÜYÜK SEÇİM: son sahne, bu seçimle Rıza abiye söylenene göre değişir.
+# SAHNE imza
+ad: İmza
+yer: ust
+huyu: imzala
+
+## METİN
+Pazar günü Filiz abla seni ve Emre'yi yemeğe çağırıyor.
+{riza=soyle} Emre'yle o günden beri ilk kez aynı masadasınız. İkiniz de az konuşuyorsunuz.
+Yemekten sonra Emre, “Artık hiçbir şey saklamayacağım,” diyor. “Üç kişiye daha borcum var, toplam yüz bin lira. Her hafta faiz ekliyorlar.”
+{zarf=geri} “Yıkamacı da o üç kişiden biri,” diyor. “Makineyi almasın diye faizi kabul ettim.”
+{riza=sus & emre.okul=oyna} “Rıza abinin otuz bin lirası bunun dışında,” diyor. “Onu da ay ay ödeyeceğim.”
+{riza=sus & emre.okul=harca} “Rıza abinin otuz bin lirası bunun dışında,” diyor. “Onu da kızının okulu açılmadan ödeyeceğim.”
+---
+Emre masaya bankadan aldığı bir kâğıt koyuyor. Banka ona yüz bin lira kredi verirse üç borcu birden kapatacak. Sonra bankaya iki yıl boyunca ayda yedi bin lira ödeyecek.
+Ama banka bir kefil istiyor. Emre ödeyemezse taksitleri kefil ödeyecek. Filiz abla hâlâ eski krediyi ödediği için kefil olamıyor.
+“Senden başka soracak kimsem yok,” diyor Emre. “Hayır dersen de anlarım.”
+On iki yıl önce o sana yardım ederken hiçbir şey imzalatmamıştı.
+
+## SEÇENEK imzala
+yazı: “Ver kalemi.”
+Kâğıdı imzalıyorsun. Emre teşekkür etmek istiyor ama sesi çıkmıyor.
+Filiz abla imzana bakıyor. “Allah ikinizi de utandırmasın,” diyor.
+
+## SEÇENEK sart
+yazı: “İmzalarım ama bir şartım var.”
+“Üç borcu beraber gidip ödeyeceğiz,” diyorsun. “Kredi bitene kadar dükkânın parasını da Filiz abla tutacak.”
+“Kırk iki yaşındayım ben,” diyor Emre. Yüzü kızarıyor. Bir süre masaya bakıyor, sonra, “Peki,” diyor. Kâğıdı imzalıyorsun.
+
+## SEÇENEK hayir
+yazı: “İmzalayamam Emre.”
+“Sen ödeyemezsen ben hiç ödeyemem,” diyorsun. “Maaşım hâlâ yarım yatıyor.”
+“Anladım,” diyor Emre. Kâğıdı katlayıp cebine koyuyor. Filiz abla tatlı getiriyor ama kimse yemiyor.
+
+
+// 10. TUR: beş ayrı son.
+# SAHNE son_banka
+ad: Altı ay sonra
+koşul: imza=imzala & riza=sus & emre.okul!=geri
+yer: selim
+
+## METİN
+Altı ay geçiyor. Senin maaşın düzeldi. Emre ise bir aydır kahveye gelmiyor.
+Bir sabah bankadan arıyorlar. “Emre Bey son iki taksiti ödemedi,” diyorlar. “Kefili sizsiniz. On dört bin lirayı sizin ödemeniz gerekiyor.”
+Emre'yi arıyorsun, açmıyor. Dükkâna gidiyorsun. Kepenk kapalı ama içeride ışık yanıyor.
+
+## SEÇENEK ode
+yazı: Dönüp on dört bin lirayı ödersin. Emre'ye bir şey söylemezsin.
+Akşam Emre kapına geliyor. “Taksitleri sen ödemişsin,” diyor.
+“Bizde hesap olmaz,” diyorsun. Bunu on iki yıl önce sana o söylemişti.
+{emre.okul!=harca} “Öyle deme,” diyor Emre. “Yine oynadım ben. Sen böyle ödedikçe ben duramıyorum.”
+{emre.okul=harca} “Öyle deme,” diyor Emre. “Ben o iki taksiti Rıza abiye verdim. Kızının okulu başlıyordu. Sana söylemeye utandım.”
+
+## SEÇENEK vur
+yazı: Emre açana kadar kepenge vurursun.
+Uzun süre sonra kepenk kalkıyor. Emre'nin sakalı uzamış, gözleri kızarmış.
+{emre.okul=harca} “Taksitleri Rıza abiye verdim,” diyor. “Kızının okulu başlıyordu. Size söyleyemedim.”
+{emre.okul=harca} Tabureye oturuyorsun. “Bana söyleseydin beraber bir yol bulurduk,” diyorsun. Ertesi gün bankaya onunla gidiyorsun.
+{emre.okul!=harca} “Yine oynadım,” diyor. “Tek başıma bırakamıyorum Selim. Bana yardım et.”
+{emre.okul!=harca} Ertesi sabah onu, bahsi bırakmak isteyenlere yardım eden bir yere götürüyorsun. Yolda durup, “Eve mi dönsek?” diyor.
+{emre.okul!=harca} “Evde oturma, kafayı yersin,” diyorsun. Emre gülüyor, yürümeye devam ediyorsunuz.
+
+## SEÇENEK birak
+yazı: Taksitleri sen ödersin ama Emre'yle görüşmeyi kesersin.
+Banka parayı ay ay senden almaya başlıyor. Emre birkaç kez arıyor, açmıyorsun.
+Bir akşam zil çalıyor. Perdeyi aralayıp bakıyorsun. Kapıda Emre var. Açmıyorsun ama gitmiyor, bekliyor.
+On iki yıl önce de sen açana kadar böyle beklerdi.
+
+
+# SAHNE son_taksit
+ad: Altı ay sonra
+koşul: imza=imzala & riza!=sus veya imza=imzala & emre.okul=geri
+yer: kahve
+
+## METİN
+Altı ay geçiyor. Emre'yle kahvede oturuyorsunuz. “Altıncı taksiti de ödedim,” diyor. “Altı aydır bahis oynamıyorum.” Geriye on sekiz taksit kaldı.
+{riza=soyle} Rıza abi çayları getiriyor. O akşam yüzünden Emre'yle uzun süre dargın kaldınız ama artık yine beraber oturuyorsunuz.
+{riza=sus} Rıza abi çayları getiriyor. Emre'nin o otuz bin lirayı hiç harcamadan geri getirdiğini unutmadı.
+{riza=emreye} Rıza abi çayları getirirken Emre'nin omzuna dokunuyor. Doğruyu ondan duyduğu günden beri Emre'yi daha çok sever oldu.
+Emre'nin bilmediği bir şey var. Sen her ay gizlice bankayı arıyor, taksiti ödeyip ödemediğini soruyorsun.
+
+## SEÇENEK soyle
+yazı: “Ben her ay bankayı arıyorum. Ödedin mi diye.”
+Emre önce bozuluyor. Sonra, “Ben de olsam arardım,” diyor. “Ara, için rahat etsin. Ama bir gün aramayı unutursan bana söyle. Çok sevinirim.”
+
+## SEÇENEK sus
+yazı: “Helal olsun sana.” Bankayı aradığını söylemezsin.
+Emre'nin yüzü aydınlanıyor. “Bir tek sen bana güvendin,” diyor.
+Çayını içerken gözün takvime takılıyor. Yarın bankayı arama günün. Arayıp aramayacağını bilmiyorsun.
+
+## SEÇENEK borc
+yazı: “Peki benim param ne zaman?” diye takılırsın ona.
+“Kredi bitince sıra sende,” diyor Emre. “Faiz isteme ama. On iki yıl önce ben senden istemedim.”
+O dört aylık kiradan ilk kez söz ediyor. İkiniz de gülüyorsunuz.
+
+
+# SAHNE son_kasa
+ad: Altı ay sonra
+koşul: imza=sart
+yer: dukkan
+
+## METİN
+Altı ay geçiyor. Üç borcu beraber gidip kapattınız. Dükkânın parasını Filiz abla tutuyor, kredi taksitlerini de her ay o yatırıyor. Emre çay parasını bile ondan istiyor.
+{zarf=al} Filiz abla biriken parayla Emre'ye ikinci el bir anahtar makinesi aldı.
+{riza=sus & emre.okul!=geri} Rıza abinin parası da ay ay ödeniyor.
+Emre altı aydır bahis oynamıyor. Ama artık sana şaka da yapmıyor. Bu akşam dükkânı kapatırken, “Selim,” diyor, “sen benim arkadaşım mısın, bekçim mi?”
+
+## SEÇENEK birak
+yazı: “Arkadaşınım. Bu ayın taksitini sen yatır.”
+Yedi bin lirayı ona veriyorsun. Emre bankamatiğe gidiyor. Yarım saat geçiyor, gelmiyor. Bir saat geçiyor, hâlâ gelmiyor.
+Sonunda kapıdan giriyor, makbuzu önüne koyuyor. “Sıra vardı,” diyor. “Merak ettin, değil mi? Hadi, sahile inelim.”
+
+## SEÇENEK surer
+yazı: “Kredi bitene kadar bekçinim.”
+“Daha on sekiz ay var,” diyor Emre.
+“Olsun,” diyorsun. “Sen de beni dört ay bekledin. Her akşam kapıma geldin.”
+Emre cevap vermiyor. Ama kepengi indirirken bir ucunu sana bırakıyor, beraber indiriyorsunuz.
+
+## SEÇENEK ikisi
+yazı: “İkisi birden olamaz mıyım?”
+“Olursun,” diyor Emre. “Ama insan bekçisine derdini anlatamıyor.”
+Eve yürürken düşünüyorsun. Emre bahsi bıraktı, borcunu ödüyor. Ama altı aydır sana hiçbir derdini anlatmadı.
+
+
+# SAHNE son_odestik
+ad: Altı ay sonra
+koşul: imza=hayir & riza=soyle
+yer: selim
+
+## METİN
+Altı ay geçiyor. Emre dükkânı başkasına devretti, aldığı parayla üç borcunu kapattı. Şimdi uzak bir semtte, başka bir çilingirin yanında çalışıyor. O pazardan beri hiç konuşmadınız.
+Bu akşam kapını çalıyor. İçeri girmeden sana bir zarf uzatıyor.
+{zarf=al} “Kalan yirmi bin lira,” diyor. “Altı ayda biriktirdim. Artık ödeştik.”
+{zarf!=al} “Kırk bin lira,” diyor. “Altı ayda biriktirdim. Artık ödeştik.”
+
+## SEÇENEK al
+yazı: Zarfı alırsın. “Sağ ol. Ödeştik.”
+El sıkışıyorsunuz. Yirmi yıldır vedalaşırken hep sarılırdınız, bu kez sarılmıyorsunuz.
+Emre gidince zarftaki parayı sayıyorsun. Eksik yok.
+
+## SEÇENEK motor
+yazı: “Ödeşmedik. Sen benim için motorunu sattın.”
+{kavga=motor} “Onu geri istemek için yapmadım,” diyor Emre.
+{kavga!=motor} Emre bunu bildiğini yeni öğreniyor. “Onu geri istemek için yapmadım,” diyor.
+Zarfı eline bırakıp gidiyor. Bir hafta sonra kahvede karşılaşıyorsunuz. Emre başka bir masaya oturuyor ama altı aydır ilk kez sana selam veriyor.
+
+## SEÇENEK cay
+yazı: “İçeri gel, bir çay içelim.”
+“Başka zaman,” diyor Emre. Merdivenden inerken duruyor. “Geçiştirmek için söylemiyorum,” diyor. “Gerçekten başka zaman.”
+Kapıyı hemen kapatmıyorsun. Ayak sesleri bitene kadar bekliyorsun.
+
+
+# SAHNE son_baska
+ad: Altı ay sonra
+koşul: imza=hayir & riza!=soyle
+yer: kahve
+
+## METİN
+Altı ay geçiyor. Emre dükkânı başkasına devretti, aldığı parayla üç borcunu kapattı. Şimdi başka bir çilingirin yanında çalışıyor.
+Sana olan borcunu maaşından ay ay ödüyor.
+{riza=sus & emre.okul!=geri} Rıza abinin parasını da öyle ödüyor.
+Akşamları yine kahvede buluşuyorsunuz. Emre eski dükkânının önünden geçmemek için yolunu uzatıyor.
+Bu akşam çayını karıştırırken, “İmzalasaydın dükkân belki hâlâ benimdi,” diyor. Sesi kızgın değil, üzgün.
+
+## SEÇENEK belki
+yazı: “Belki. Belki de ikimiz birden batardık.”
+“O da olabilirdi,” diyor Emre. Cebinden bin lira çıkarıp önüne koyuyor. “Bu ayın parası.”
+Altı aydır her ay bin lira getiriyor. Bir kere bile geciktirmedi.
+
+## SEÇENEK pisman
+yazı: “Keşke imzalasaydım.”
+“Öyle deme,” diyor Emre. “İmzalasaydın belki yine oynardım, borç sana kalırdı.”
+Bir süre susuyor. “Ama dükkânı çok özlüyorum,” diyor.
+
+## SEÇENEK motor
+yazı: “Sen benim için motorunu sattın. Ben senin için bir imza atamadım.”
+{esik!=motor & otuzbin!=borc} Emre şaşırıyor. “Demek motoru biliyorsun,” diyor.
+“O zaman otuz yaşındaydım, bir motorum vardı, onu sattım,” diyor. “Senden iki yıllık borca imza istedim. İkisi aynı şey değil Selim. Ben de olsam korkardım.”
+
+
+# SON
+başlık: Selim'in hikâyesi bitti
+liste başlığı: Kimin kime borcu kaldı
+liste {zarf=al & imza!=hayir}: Emre sana hâlâ yirmi bin lira borçlu.
+liste {zarf!=al & imza!=hayir}: Emre sana hâlâ kırk bin lira borçlu.
+liste {imza=hayir & riza!=soyle}: Emre sana olan borcunu ay ay ödüyor, daha bitmedi.
+liste {imza=hayir & riza=soyle}: Emre'nin sana borcu kalmadı.
+liste {son_banka=ode|birak}: Emre'nin bankaya ödemediği taksitleri sen ödedin.
+liste {son_banka=ode|vur|birak}: Emre, Rıza abiye kızının okul parasını borçlu.
+liste {riza=sus & otuzbin!=gidelim}: Sen, bildiğini söylemediğin için Rıza abiye bir özür borçlusun.
+liste: Sen Emre'ye dört aylık kira ve kırmızı bir motor borçlusun.
+liste {zarf!=al}: Kiranı ödemek için babanın saatini sattın. Emre bunu hâlâ bilmiyor.
+soru başlığı: Aklında kalsın
+soru: Emre'nin motorunu senin için sattığını o zaman bilseydin, o parayı yine alır mıydın?

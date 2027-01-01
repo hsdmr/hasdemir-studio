@@ -136,7 +136,7 @@ const listeOku=async()=>(await dosyaOku("liste.txt")).split(/\r?\n/).map(x=>x.tr
 async function anaSayfa(){
   gelen=null;adresiYaz("");H=O=null;ad=null;resmiKoy("");yak("");document.title="Düşünce Deneyi";
   const kutu=el("div","secenekler"), not=el("p","dip","Cevapların yalnızca bu cihazda durur. Bir arkadaşına sen göndermedikçe hiçbir yere gitmez.");
-  goster([el("h1","","Düşünce Deneyi"),el("p","","Bir olayın içindeki insanlardan biri oluyorsun, ne yapacağını sen seçiyorsun. Sonra aynı olayı bir de ötekinin yerinden yaşıyorsun."),
+  goster([el("h1","","Düşünce Deneyi"),el("p","","Bir olayın içindeki insanlardan biri oluyorsun, ne yapacağını sen seçiyorsun. Doğru cevap yok, puan yok."),
     kutu,dugmeler(dugme("sade","Dosyadan hikâye aç",()=>$("dosya").click())),not]);
   let adlar;
   try{adlar=await listeOku();}

@@ -2,10 +2,10 @@
   <g data-yer="kahve"><path class="duvar" d="M10 84h84v50H10zM5 84l8-14h78l8 14z"/><rect class="cam" x="18" y="93" width="44" height="26"/><rect class="cam" x="70" y="93" width="17" height="41"/><text x="52" y="62" text-anchor="middle">Kahve</text></g>
   <path class="duvar" d="M112 42h66v92h-66zM106 42l8-10h62l8 10zM162 20h7v14h-7z"/>
   <g data-yer="emre"><rect class="cam" x="124" y="52" width="16" height="18"/><rect class="cam" x="150" y="52" width="16" height="18"/><text data-kisi="emre" x="145" y="26" text-anchor="middle">Emre</text></g>
-  <g data-yer="dukkan"><rect class="cam" x="120" y="108" width="50" height="26"/><text x="145" y="98" text-anchor="middle">Anahtarcı</text></g>
+  <g data-yer="dukkan"><rect class="cam" x="120" y="108" width="50" height="26"/><text x="145" y="98" text-anchor="middle">Çilingir</text></g>
   <path class="duvar" d="M198 6h98v128h-98z"/>
   <g data-yer="ust"><rect class="cam" x="208" y="16" width="20" height="24"/><rect class="cam" x="237" y="16" width="20" height="24"/><rect class="cam" x="266" y="16" width="20" height="24"/><text data-kisi="filiz" x="302" y="32">Filiz abla</text></g>
-  <g data-yer="deniz"><rect class="cam" x="208" y="54" width="20" height="24"/><rect class="cam" x="237" y="54" width="20" height="24"/><rect class="cam" x="266" y="54" width="20" height="24"/><text data-kisi="deniz" x="302" y="70">Deniz</text></g>
+  <g data-yer="selim"><rect class="cam" x="208" y="54" width="20" height="24"/><rect class="cam" x="237" y="54" width="20" height="24"/><rect class="cam" x="266" y="54" width="20" height="24"/><text data-kisi="selim" x="302" y="70">Selim</text></g>
   <g data-yer="nermin"><rect class="cam" x="208" y="92" width="20" height="24"/><rect class="cam" x="237" y="92" width="20" height="24"/><rect class="cam" x="266" y="92" width="20" height="24"/><text data-kisi="nermin" x="302" y="108">Nermin H.</text></g>
   <path class="duvar" d="M0 134h360v3H0z"/>
 </svg>
